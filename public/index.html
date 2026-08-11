@@ -1,0 +1,3011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUTOMATED — Never Miss Another Assignment</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#120b26">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Automated">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAEtElEQVR4nOWWTY+cxRHH/1X99swzMzv77jXOht0kSEjEHEAI+eQ4kXLKJck1pySH+IDEF+Er8Ak4EUHgGHFJBFIwRkA2CrZ3/RLvrnd3Zud5Zp5+uqu4YGxFO4OFwyl16kNX/fpf1dXV9JvXJWhyUAf1qg45qFpIgFoSL+IoBxUL9SqeYJFDFkcIyAbZI3uIE1jKhaoFrOZAGlSciqXM+J7t/wrAAAMKACCAHq7/BwAFGBgyjwlBQdAInRI5/XbEkylQ7UhiUNQ0TWOTx10QiG46SyAFzXG13xqciJy1O3E8icMO6C5pKc2UeMuUP24FOVoSkP+OACJC0o+PP+8uX1hzy2LMRs6cqmPInfpgTbHuehFtMTvC3BQRuMXe6vH72//eufe3AYel2MR2CPY9u3Ch3PgX4xAZXBiVWdWYB2BwnSdLl3u/e+33n6yOm+Mb4Fz5wZD5mHW9jSvAnqSKzSmxnUGYq0AhTtYWzKrBwvb5o/q45I6XFioFpJbpgLsR0kItoDMqPa8GTJRjriJOWtyrJv+xxaqxRmKpqT+tWtc7NEbratBWpbLw2Y0xWwEhRaGtjPXBJ0eYSt5vjreQi/b0RtGbsC9S3W9rQ6xkNMeZp5xz/hFPwotqO6Vt4+LzFz84vfaPe5+WYe2IaewLyq2k2gsccetLmtF0ZwNYUHnplOXkPbS3719ZpV+/8vxzr/3hjZWdt/b+cmV8WqSkneUqxnNF70HXsszs6TMACpCi7oJIQ9Ov9qolE18O6Vc/3b74x6vv/ETe3HvnhZN7zcnh7pq/tdlbqDMBs9r5LAUEFpz26bQjyzlMruWoremVXw6nR3f3ty/94v3RZ38e6HuXn5leGLx06zRkldmPxdm3SBmDE/z9FetUuyfh+kcPdpuDa6OROOc3zm386eq7C+d/+8/8sy8SGc0GJs9UcAaAFK3Dxj62bsnbv+R+vRpHk2Sjbg9cpxyM5eeTZ698OHxm2EwLeBCpfv18f5PieQAFFJQRHS5el81d2d1CvVhw7iwdpM3D6kcH8dwwauBxMD63JiuxcgaxsigDMLMBquAASkqslJGW+JzTH95KbqdxfXZHyZMq6XjJekGQ3JY29W1nmhPgc84GlrB4UD/OeAxA0AYrVyD7RC3jvoRnCQPTTiBiUovJpcLVQq12R220PDUy+HT84NWl9WvDuOKZlCw7gYGs7tf6kMEPg0NbdM6r74K7apfJbRIi0k3B7UwJNMwsUAYWOQVOKy51jEm5vzPxR+1os5Od4ZhNk1JgkkdDyD4qDEMS9v8Km9FfTn6R464EA02CJGbdmg/rImYzFbPC4fPaqKrn8v7ETdr16yOfMlkY6ODuJHtjVf47RcSIQ1JAWy5C05kK9bSAGsBo9ndiM8TiD0QmEppkLIq+6FiKAlza/kntoK7K9iihM7vIxCCCIT068R0rFlIldZSXl7Rqsgs0egCvpJlD0OaUqAKOsyclVVEBVEvjJD/eE2ddU0AVKRKIjEIJPih7WFUjRFG8gTOwCiTWJoMUApCeOf5nzgMiEAGqAA532RF5FU9koZKlJQqAJfHzfhRzAY8bW5CCFEQgPFo8ke8T7XqSL9xTAZ7CvgIMiXtgNqm5fAAAAABJRU5ErkJggg==" type="image/png">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ===================== TOKENS ===================== */
+  :root{
+    --bg-void:#0a0714;
+    --bg-deep:#120b26;
+    --bg-panel:#171034;
+    --purple-900:#3a1466;
+    --purple-700:#6d28d9;
+    --purple-500:#8b5cf6;
+    --pink-500:#ec4899;
+    --pink-400:#f472b6;
+    --blue-400:#38bdf8;
+    --blue-300:#7dd3fc;
+    --alarm-red:#fb4570;
+    --white:#f8f7fc;
+    --mist:#b8b3cf;
+    --mist-dim:#7c76a0;
+    --line:rgba(248,247,252,0.09);
+    --glass:rgba(255,255,255,0.045);
+    --glass-strong:rgba(255,255,255,0.07);
+
+    --grad-brand: linear-gradient(135deg, var(--purple-700) 0%, var(--pink-500) 100%);
+    --grad-alarm: linear-gradient(135deg, var(--pink-500) 0%, var(--alarm-red) 100%);
+    --grad-bg: radial-gradient(ellipse 90% 60% at 50% -10%, rgba(109,40,217,0.35), transparent 60%),
+               radial-gradient(ellipse 70% 50% at 100% 10%, rgba(236,72,153,0.18), transparent 60%),
+               var(--bg-void);
+
+    --font-display:'Space Grotesk', sans-serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+
+    --radius-lg: 28px;
+    --radius-md: 18px;
+    --radius-sm: 10px;
+
+    --ease: cubic-bezier(.16,.84,.44,1);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background: var(--grad-bg);
+    color: var(--white);
+    font-family: var(--font-body);
+    line-height:1.5;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block; max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer; border:none;}
+  ul{list-style:none;}
+  .container{
+    width:100%;
+    max-width:1220px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  section{position:relative;}
+
+  ::selection{background:var(--pink-500); color:#fff;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ===================== UTILITIES ===================== */
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--blue-300);
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:7px; height:7px; border-radius:50%;
+    background:var(--blue-300);
+    box-shadow:0 0 10px var(--blue-300);
+    animation:pulse-dot 1.8s ease-in-out infinite;
+  }
+  @keyframes pulse-dot{
+    0%,100%{opacity:1; transform:scale(1);}
+    50%{opacity:0.4; transform:scale(0.75);}
+  }
+
+  .grad-text{
+    background:var(--grad-brand);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:15px 28px;
+    border-radius:100px;
+    font-family:var(--font-body);
+    font-weight:600;
+    font-size:15px;
+    transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease), border-color .35s var(--ease);
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--grad-brand);
+    color:#fff;
+    box-shadow:0 8px 30px -8px rgba(236,72,153,0.55);
+  }
+  .btn-primary:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 40px -8px rgba(236,72,153,0.75);
+  }
+  .btn-ghost{
+    background:var(--glass);
+    color:var(--white);
+    border:1px solid var(--line);
+    backdrop-filter:blur(12px);
+  }
+  .btn-ghost:hover{
+    background:var(--glass-strong);
+    border-color:rgba(248,247,252,0.22);
+    transform:translateY(-2px);
+  }
+  .btn-sm{padding:10px 20px; font-size:13px;}
+
+  .reveal{
+    opacity:0;
+    transform:translateY(28px);
+    transition: opacity .8s var(--ease), transform .8s var(--ease);
+  }
+  .reveal.in-view{opacity:1; transform:translateY(0);}
+
+  /* ===================== NAVBAR ===================== */
+  .navbar{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:18px 0;
+    transition: background .4s ease, border-color .4s ease, padding .4s ease;
+    border-bottom:1px solid transparent;
+  }
+  .navbar.scrolled{
+    background:rgba(10,7,20,0.72);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--line);
+    padding:12px 0;
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:19px;
+    letter-spacing:0.02em;
+  }
+  .logo-mark{
+    width:34px; height:34px;
+    border-radius:9px;
+    background:var(--grad-brand);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 22px -4px rgba(139,92,246,0.7);
+    position:relative;
+    flex-shrink:0;
+    overflow:hidden;
+  }
+  .logo-mark svg{width:19px; height:19px;}
+  .logo-img{width:100%; height:100%; object-fit:cover; display:block; border-radius:9px;}
+
+  .nav-links{
+    display:flex; align-items:center; gap:38px;
+  }
+  .nav-links a{
+    font-size:14.5px; font-weight:500; color:var(--mist);
+    position:relative; padding:4px 0;
+    transition:color .25s ease;
+  }
+  .nav-links a::after{
+    content:'';
+    position:absolute; left:0; bottom:0; height:1px; width:0;
+    background:var(--grad-brand);
+    transition:width .3s var(--ease);
+  }
+  .nav-links a:hover{color:var(--white);}
+  .nav-links a:hover::after{width:100%;}
+
+  .nav-right{display:flex; align-items:center; gap:18px;}
+  .nav-toggle{
+    display:none;
+    width:38px; height:38px;
+    border-radius:10px;
+    background:var(--glass);
+    border:1px solid var(--line);
+    align-items:center; justify-content:center;
+    flex-direction:column; gap:4px;
+  }
+  .nav-toggle span{width:16px; height:1.5px; background:var(--white); border-radius:2px;}
+
+  .mobile-menu{
+    display:none;
+    position:fixed; top:0; right:0; bottom:0;
+    width:78%; max-width:320px;
+    background:var(--bg-deep);
+    border-left:1px solid var(--line);
+    z-index:200;
+    padding:100px 32px 40px;
+    transform:translateX(100%);
+    transition:transform .45s var(--ease);
+    flex-direction:column;
+    gap:28px;
+  }
+  .mobile-menu.open{transform:translateX(0);}
+  .mobile-menu a{font-size:17px; font-weight:500; color:var(--white);}
+  .menu-overlay{
+    display:none;
+    position:fixed; inset:0; background:rgba(5,3,12,0.6);
+    backdrop-filter:blur(4px);
+    z-index:150; opacity:0; pointer-events:none;
+    transition:opacity .4s ease;
+  }
+  .menu-overlay.open{opacity:1; pointer-events:auto;}
+
+  /* ===================== HERO ===================== */
+  .hero{
+    padding:168px 0 110px;
+    position:relative;
+    overflow:hidden;
+  }
+  .radar-bg{
+    position:absolute; top:-180px; right:-220px;
+    width:820px; height:820px;
+    pointer-events:none;
+    opacity:0.55;
+  }
+  .radar-bg .ring{
+    position:absolute; inset:0;
+    border-radius:50%;
+    border:1px solid rgba(139,92,246,0.25);
+  }
+  .radar-bg .ring:nth-child(1){inset:120px; animation:radar-expand 4.5s ease-out infinite;}
+  .radar-bg .ring:nth-child(2){inset:120px; animation:radar-expand 4.5s ease-out infinite 1.5s;}
+  .radar-bg .ring:nth-child(3){inset:120px; animation:radar-expand 4.5s ease-out infinite 3s;}
+  @keyframes radar-expand{
+    0%{transform:scale(0.3); opacity:0.8; border-color:rgba(236,72,153,0.5);}
+    100%{transform:scale(1.7); opacity:0; border-color:rgba(139,92,246,0);}
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:40px;
+    align-items:center;
+    position:relative;
+    z-index:2;
+  }
+  .hero-copy h1{
+    font-family:var(--font-display);
+    font-size:clamp(38px, 5vw, 60px);
+    line-height:1.06;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    margin:20px 0 22px;
+  }
+  .hero-copy p{
+    font-size:17.5px;
+    color:var(--mist);
+    max-width:460px;
+    margin-bottom:36px;
+  }
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:44px;}
+
+  .trust-row{
+    display:flex; align-items:center; gap:14px;
+  }
+  .avatar-stack{display:flex;}
+  .avatar-stack span{
+    width:30px; height:30px; border-radius:50%;
+    background:var(--grad-brand);
+    border:2px solid var(--bg-void);
+    margin-left:-8px;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-mono); font-size:10px; font-weight:600;
+  }
+  .avatar-stack span:first-child{margin-left:0;}
+  .trust-row small{color:var(--mist-dim); font-size:13px;}
+
+  /* ---- platform support row ---- */
+  .platform-row{
+    display:flex; align-items:center; gap:18px;
+    flex-wrap:wrap;
+    margin-bottom:28px;
+  }
+  .platform-row span.platform-label{
+    color:var(--mist-dim); font-size:12px; letter-spacing:.04em;
+    text-transform:uppercase; font-family:var(--font-mono);
+  }
+  .platform-badges{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+  .platform-badge{
+    display:flex; align-items:center; gap:7px;
+    padding:7px 12px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.12);
+    background:rgba(255,255,255,.04);
+    color:var(--mist);
+    font-size:12.5px; font-weight:500;
+  }
+  .platform-badge svg{width:15px; height:15px; flex-shrink:0;}
+
+  /* ---- phone mockup ---- */
+  .phone-wrap{
+    position:relative;
+    display:flex; justify-content:center;
+    perspective:1200px;
+  }
+  .phone{
+    width:290px;
+    aspect-ratio:290/595;
+    border-radius:42px;
+    background:linear-gradient(160deg, #1c1436, #0f0a22);
+    border:1px solid rgba(248,247,252,0.12);
+    box-shadow:
+      0 40px 90px -25px rgba(109,40,217,0.55),
+      0 0 0 1px rgba(255,255,255,0.02) inset;
+    padding:14px;
+    position:relative;
+    transform:rotateY(-8deg) rotateX(2deg);
+    animation:float-phone 6s ease-in-out infinite;
+  }
+  @keyframes float-phone{
+    0%,100%{transform:rotateY(-8deg) rotateX(2deg) translateY(0);}
+    50%{transform:rotateY(-8deg) rotateX(2deg) translateY(-14px);}
+  }
+  .phone-screen{
+    width:100%; height:100%;
+    background:linear-gradient(180deg, #17102f 0%, #0d0820 100%);
+    border-radius:30px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid rgba(255,255,255,0.06);
+  }
+  .phone-notch{
+    position:absolute; top:10px; left:50%; transform:translateX(-50%);
+    width:80px; height:20px; background:#0a0714; border-radius:20px;
+    z-index:5;
+  }
+  .screen-header{
+    padding:38px 18px 14px;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .screen-header .app-name{font-family:var(--font-mono); font-size:11px; letter-spacing:0.1em; color:var(--mist-dim); text-transform:uppercase;}
+  .screen-header .status-chip{
+    font-family:var(--font-mono); font-size:9.5px; padding:4px 9px; border-radius:20px;
+    background:rgba(56,189,248,0.14); color:var(--blue-300); border:1px solid rgba(56,189,248,0.25);
+  }
+  .screen-greeting{padding:0 18px 16px;}
+  .screen-greeting h4{font-family:var(--font-display); font-size:17px; font-weight:600;}
+  .screen-greeting p{font-size:11.5px; color:var(--mist-dim); margin-top:2px;}
+
+  .task-card{
+    margin:0 18px 10px;
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:12px 14px;
+  }
+  .task-card .top{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;}
+  .task-card .top span:first-child{font-size:12.5px; font-weight:600;}
+  .task-card .top span:last-child{font-family:var(--font-mono); font-size:10px; color:var(--mist-dim);}
+  .bar{height:5px; border-radius:6px; background:rgba(255,255,255,0.08); overflow:hidden;}
+  .bar i{display:block; height:100%; border-radius:6px;}
+  .bar.blue i{width:70%; background:linear-gradient(90deg,var(--blue-400),var(--purple-500));}
+  .bar.pink i{width:35%; background:linear-gradient(90deg,var(--purple-500),var(--pink-500));}
+  .bar.red i{width:8%; background:linear-gradient(90deg,var(--pink-500),var(--alarm-red));}
+  .task-card.danger{border-color:rgba(251,69,112,0.35); background:rgba(251,69,112,0.06);}
+  .task-card.danger .top span:first-child{color:#ffb3c6;}
+
+  .float-alert{
+    position:absolute;
+    left:14px; right:14px; bottom:16px;
+    background:rgba(23,16,49,0.92);
+    border:1px solid rgba(251,69,112,0.4);
+    border-radius:14px;
+    padding:12px 14px;
+    display:flex; gap:10px; align-items:flex-start;
+    backdrop-filter:blur(10px);
+    animation:alert-in 0.6s var(--ease) both, alert-shake 2.6s ease-in-out 1.2s infinite;
+    box-shadow:0 10px 30px -8px rgba(251,69,112,0.5);
+  }
+  @keyframes alert-in{from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:translateY(0);}}
+  @keyframes alert-out{to{opacity:0; transform:translateY(-10px);}}
+  @keyframes alert-shake{
+    0%,100%{transform:translateX(0);}
+    92%{transform:translateX(0);}
+    93%{transform:translateX(-3px);}
+    94%{transform:translateX(3px);}
+    95%{transform:translateX(-3px);}
+    96%{transform:translateX(2px);}
+    97%{transform:translateX(0);}
+  }
+  .float-alert .dot{
+    width:30px; height:30px; border-radius:9px; flex-shrink:0;
+    background:var(--grad-alarm);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 16px -2px rgba(251,69,112,0.8);
+  }
+  .float-alert .dot svg{width:15px; height:15px;}
+  .float-alert strong{font-size:12px; display:block; margin-bottom:2px;}
+  .float-alert span{font-size:11px; color:var(--mist);}
+
+  /* ===================== SECTION HEADERS ===================== */
+  .sec-head{
+    max-width:600px;
+    margin:0 auto 56px;
+    text-align:center;
+  }
+  .sec-head .eyebrow{justify-content:center; margin-bottom:16px;}
+  .sec-head h2{
+    font-family:var(--font-display);
+    font-size:clamp(28px, 3.6vw, 42px);
+    font-weight:700;
+    letter-spacing:-0.01em;
+    margin-bottom:14px;
+  }
+  .sec-head p{color:var(--mist); font-size:16px;}
+
+  /* ===================== FEATURES ===================== */
+  .features{padding:120px 0 90px;}
+  .feature-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:18px;
+  }
+  .feature-card{
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    padding:30px 24px;
+    transition:transform .4s var(--ease), border-color .4s ease, background .4s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .feature-card::before{
+    content:'';
+    position:absolute; top:0; left:0; right:0; height:2px;
+    background:var(--grad-brand);
+    transform:scaleX(0); transform-origin:left;
+    transition:transform .5s var(--ease);
+  }
+  .feature-card:hover{
+    transform:translateY(-6px);
+    border-color:rgba(248,247,252,0.18);
+    background:var(--glass-strong);
+  }
+  .feature-card:hover::before{transform:scaleX(1);}
+  .f-icon{
+    width:46px; height:46px; border-radius:13px;
+    background:var(--grad-brand);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:20px;
+    box-shadow:0 10px 24px -8px rgba(139,92,246,0.6);
+  }
+  .f-icon svg{width:22px; height:22px; stroke:#fff;}
+  .feature-card h3{font-family:var(--font-display); font-size:17.5px; font-weight:600; margin-bottom:9px;}
+  .feature-card p{font-size:14px; color:var(--mist); line-height:1.6;}
+
+  /* ===================== HOW IT WORKS ===================== */
+  .how{padding:90px 0;}
+  .how-track{
+    position:relative;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .how-track::before{
+    content:'';
+    position:absolute; top:27px; left:12%; right:12%;
+    height:1px;
+    background:linear-gradient(90deg, var(--blue-400), var(--purple-500), var(--alarm-red));
+    opacity:0.4;
+  }
+  .how-step{position:relative; text-align:left;}
+  .how-tag{
+    display:inline-flex; align-items:center; justify-content:center;
+    font-family:var(--font-mono);
+    font-size:11px; letter-spacing:0.08em;
+    padding:8px 16px 8px 14px;
+    border-radius:100px;
+    margin-bottom:22px;
+    border:1px solid var(--line);
+    background:var(--bg-void);
+    gap:8px;
+    position:relative; z-index:2;
+  }
+  .how-tag i{width:6px; height:6px; border-radius:50%;}
+  .how-step:nth-child(1) .how-tag i{background:var(--blue-400); box-shadow:0 0 8px var(--blue-400);}
+  .how-step:nth-child(2) .how-tag i{background:var(--purple-500); box-shadow:0 0 8px var(--purple-500);}
+  .how-step:nth-child(3) .how-tag i{background:var(--alarm-red); box-shadow:0 0 8px var(--alarm-red);}
+  .how-step h3{font-family:var(--font-display); font-size:19px; font-weight:600; margin-bottom:10px;}
+  .how-step p{font-size:14.5px; color:var(--mist); max-width:280px;}
+
+  /* ===================== DEMO ===================== */
+  .demo{padding:90px 0 120px;}
+  .demo-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+    align-items:end;
+  }
+  .demo-phone{
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:26px;
+    padding:16px;
+    transition:transform .4s var(--ease), border-color .4s ease;
+  }
+  .demo-phone:hover{transform:translateY(-8px); border-color:rgba(248,247,252,0.2);}
+  .demo-phone .mini-screen{
+    border-radius:16px;
+    background:linear-gradient(180deg,#17102f, #0d0820);
+    padding:18px 14px;
+    min-height:280px;
+    border:1px solid rgba(255,255,255,0.06);
+    display:flex; flex-direction:column; gap:10px;
+  }
+  .demo-label{
+    margin-top:16px; text-align:center;
+  }
+  .demo-label span{font-family:var(--font-mono); font-size:11px; color:var(--mist-dim); letter-spacing:0.06em;}
+  .demo-label h4{font-family:var(--font-display); font-size:15px; font-weight:600; margin-top:3px;}
+
+  .mini-noti{
+    background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.25);
+    border-radius:11px; padding:10px 12px; font-size:11px;
+  }
+  .mini-noti strong{display:block; font-size:11.5px; margin-bottom:3px;}
+  .mini-noti span{color:var(--mist);}
+
+  .mini-alarm{
+    flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+  }
+  .alarm-ring{
+    width:64px; height:64px; border-radius:50%;
+    background:var(--grad-alarm);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 0 0 rgba(251,69,112,0.5);
+    animation:sonar 1.8s ease-out infinite;
+  }
+  @keyframes sonar{
+    0%{box-shadow:0 0 0 0 rgba(251,69,112,0.55);}
+    70%{box-shadow:0 0 0 22px rgba(251,69,112,0);}
+    100%{box-shadow:0 0 0 0 rgba(251,69,112,0);}
+  }
+  .alarm-ring svg{width:26px; height:26px;}
+  .mini-alarm p{font-size:12px; color:var(--mist); text-align:center;}
+
+  .mini-success{flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;}
+  .check-badge{
+    width:64px; height:64px; border-radius:50%;
+    background:linear-gradient(135deg,#34d399,#10b981);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 30px -6px rgba(16,185,129,0.7);
+  }
+  .check-badge svg{width:28px; height:28px;}
+  .mini-success p{font-size:12px; color:var(--mist);}
+
+  /* ===================== CTA / WAITLIST ===================== */
+  .cta{padding:40px 0 120px;}
+  .cta-panel{
+    background:var(--grad-brand);
+    border-radius:32px;
+    padding:70px 40px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-panel::before{
+    content:'';
+    position:absolute; inset:0;
+    background:radial-gradient(circle at 30% 20%, rgba(255,255,255,0.25), transparent 45%);
+    pointer-events:none;
+    z-index:0;
+  }
+  .cta-panel h2,
+  .cta-panel > p,
+  .waitlist-form,
+  .form-success,
+  .countdown-box,
+  .enter-app-box,
+  .trust-text{
+    position:relative;
+    z-index:1;
+  }
+  .cta-panel h2{
+    font-family:var(--font-display);
+    font-size:clamp(28px,4vw,44px);
+    font-weight:700;
+    margin-bottom:14px;
+    position:relative;
+  }
+  .cta-panel > p{
+    color:rgba(255,255,255,0.88);
+    max-width:480px;
+    margin:0 auto 34px;
+    font-size:16px;
+    position:relative;
+  }
+  .waitlist-form{
+    display:flex; gap:10px; justify-content:center;
+    max-width:440px; margin:0 auto 18px;
+    position:relative;
+    flex-wrap:wrap;
+  }
+  .waitlist-form input{
+    flex:1; min-width:220px;
+    padding:15px 20px;
+    border-radius:100px;
+    border:1px solid rgba(255,255,255,0.3);
+    background:rgba(0,0,0,0.18);
+    color:#fff;
+    font-size:14.5px;
+    font-family:var(--font-body);
+  }
+  .waitlist-form input::placeholder{color:rgba(255,255,255,0.65);}
+  .waitlist-form input:focus{outline:2px solid #fff; outline-offset:2px;}
+  .waitlist-form button{
+    padding:15px 26px;
+    border-radius:100px;
+    background:#0a0714;
+    color:#fff;
+    font-weight:600;
+    font-size:14.5px;
+    transition:transform .3s var(--ease), background .3s ease;
+    white-space:nowrap;
+  }
+  .waitlist-form button:hover{transform:translateY(-2px); background:#150e2b;}
+  .trust-text{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:rgba(255,255,255,0.8);
+    letter-spacing:0.03em;
+    position:relative;
+  }
+  .form-success{
+    display:none;
+    font-size:14px; font-weight:600; color:#fff;
+    background:rgba(0,0,0,0.2);
+    border-radius:100px; padding:12px 20px;
+    max-width:440px; margin:0 auto 18px;
+  }
+
+  /* ===================== FOOTER ===================== */
+  footer{
+    padding:56px 0 34px;
+    border-top:1px solid var(--line);
+  }
+  .footer-top{
+    display:flex; justify-content:space-between; align-items:flex-start;
+    flex-wrap:wrap; gap:40px;
+    margin-bottom:44px;
+  }
+  .footer-brand p{color:var(--mist-dim); font-size:13.5px; margin-top:12px; max-width:260px;}
+  .footer-links{display:flex; gap:60px; flex-wrap:wrap;}
+  .footer-col h5{font-size:13px; color:var(--mist-dim); letter-spacing:0.05em; text-transform:uppercase; margin-bottom:16px; font-family:var(--font-mono); font-weight:500;}
+  .footer-col a{display:block; font-size:14px; color:var(--mist); margin-bottom:11px; transition:color .25s ease;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:16px;
+    padding-top:28px; border-top:1px solid var(--line);
+  }
+  .footer-bottom small{color:var(--mist-dim); font-size:13px;}
+  .socials{display:flex; gap:10px;}
+  .socials a{
+    width:36px; height:36px; border-radius:10px;
+    background:var(--glass); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    transition:background .25s ease, border-color .25s ease, transform .25s ease;
+  }
+  .socials a:hover{background:var(--glass-strong); border-color:rgba(248,247,252,0.25); transform:translateY(-2px);}
+  .socials svg{width:16px; height:16px;}
+
+  /* ===================== WAITLIST COUNTDOWN ===================== */
+  .countdown-box{
+    display:none;
+    max-width:440px; margin:0 auto 18px;
+    background:rgba(0,0,0,0.2);
+    border:1px solid rgba(255,255,255,0.25);
+    border-radius:20px;
+    padding:22px 24px;
+    text-align:center;
+    position:relative;
+  }
+  .countdown-box p{
+    color:rgba(255,255,255,0.85);
+    font-size:13px;
+    margin-bottom:10px;
+  }
+  .countdown-number{
+    font-family:var(--font-mono);
+    font-size:34px;
+    font-weight:600;
+    color:#fff;
+    letter-spacing:0.04em;
+  }
+  .countdown-track{
+    height:5px; border-radius:6px;
+    background:rgba(255,255,255,0.15);
+    margin-top:14px; overflow:hidden;
+  }
+  .countdown-fill{
+    height:100%; width:0%;
+    background:#fff;
+    border-radius:6px;
+    transition:width 1s linear;
+  }
+  .enter-app-box{
+    display:none;
+    max-width:440px; margin:0 auto 18px;
+    text-align:center;
+  }
+  .enter-app-box p{
+    color:rgba(255,255,255,0.85);
+    font-size:13px;
+    margin-bottom:14px;
+  }
+  .btn-enter-app{
+    background:#0a0714;
+    color:#fff;
+    padding:15px 32px;
+    border-radius:100px;
+    font-weight:600;
+    font-size:14.5px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .3s var(--ease), box-shadow .3s var(--ease);
+    box-shadow:0 10px 30px -8px rgba(0,0,0,0.5);
+  }
+  .btn-enter-app:hover{transform:translateY(-2px) scale(1.02); box-shadow:0 16px 40px -8px rgba(0,0,0,0.6);}
+
+  /* ===================== APP DEMO MODAL ===================== */
+  .app-modal{
+    position:fixed; inset:0; z-index:500;
+    background:rgba(5,3,12,0.8);
+    backdrop-filter:blur(8px);
+    opacity:0; pointer-events:none;
+    display:flex; align-items:center; justify-content:center;
+    padding:20px;
+    transition:opacity .4s var(--ease);
+  }
+
+  /* ===================== ICT CIRCUIT BACKGROUND (app modal only) ===================== */
+  .ict-bg{
+    position:absolute; inset:0;
+    z-index:0;
+    pointer-events:none;
+    overflow:hidden;
+  }
+  .ict-bg svg{width:100%; height:100%;}
+  .ict-trace{
+    fill:none;
+    stroke:var(--purple-500);
+    stroke-width:1.4;
+    stroke-linecap:round;
+    opacity:0.22;
+  }
+  .ict-trace.blue{stroke:var(--blue-400); opacity:0.18;}
+  .ict-trace.pink{stroke:var(--pink-500); opacity:0.16;}
+  .ict-node{fill:var(--purple-500); opacity:0.4;}
+  .ict-node.blue{fill:var(--blue-400); opacity:0.35;}
+  .ict-node.pink{fill:var(--pink-500); opacity:0.32;}
+  .ict-chip{
+    fill:none;
+    stroke:var(--mist-dim);
+    stroke-width:1;
+    opacity:0.22;
+  }
+  .ict-bit{
+    font-family:var(--font-mono);
+    fill:var(--mist-dim);
+    opacity:0.24;
+  }
+  @keyframes ict-pulse{
+    0%,100%{opacity:0.15;}
+    50%{opacity:0.55;}
+  }
+  .ict-pulse{animation:ict-pulse 5s ease-in-out infinite;}
+  .ict-pulse.d1{animation-delay:0.6s;}
+  .ict-pulse.d2{animation-delay:1.4s;}
+  .ict-pulse.d3{animation-delay:2.2s;}
+  .ict-pulse.d4{animation-delay:3s;}
+  @media (prefers-reduced-motion: reduce){
+    .ict-pulse{animation:none;}
+  }
+  .app-card{position:relative; z-index:1;}
+  .app-modal.open{opacity:1; pointer-events:auto;}
+  .app-card{
+    width:100%; max-width:400px;
+    background:linear-gradient(160deg, #1c1436, #0f0a22);
+    border:1px solid rgba(248,247,252,0.14);
+    border-radius:32px;
+    box-shadow:0 40px 100px -20px rgba(109,40,217,0.6);
+    overflow:hidden;
+    transform:translateY(20px) scale(0.97);
+    transition:transform .45s var(--ease);
+    max-height:88vh;
+    display:flex; flex-direction:column;
+  }
+  .app-modal.open .app-card{transform:translateY(0) scale(1);}
+  .app-card-head{
+    padding:18px 20px;
+    display:flex; align-items:center; justify-content:space-between;
+    border-bottom:1px solid var(--line);
+    flex-shrink:0;
+  }
+  .app-card-head .app-name{font-family:var(--font-mono); font-size:11px; letter-spacing:0.1em; color:var(--mist-dim); text-transform:uppercase;}
+  .app-head-controls{display:flex; align-items:center; gap:8px;}
+  .app-card-body{
+    padding:20px;
+    overflow-y:auto;
+    position:relative;
+  }
+  .app-greeting h4{font-family:var(--font-display); font-size:19px; font-weight:600; margin-bottom:3px;}
+  .app-greeting p{font-size:12px; color:var(--mist-dim); margin-bottom:18px;}
+  .notif-permission{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:13px;
+    padding:10px 12px;
+    margin-bottom:16px;
+    font-size:11.5px;
+    color:var(--mist);
+  }
+
+  .add-task-row{
+    display:flex; gap:8px;
+    margin-bottom:12px;
+  }
+  .add-task-row input{
+    flex:1; min-width:0;
+    padding:11px 14px;
+    border-radius:11px;
+    border:1px solid var(--line);
+    background:var(--glass);
+    color:var(--white);
+    font-size:13px;
+    font-family:var(--font-body);
+  }
+  .add-task-row input::placeholder{color:var(--mist-dim);}
+  .add-task-row input:focus{outline:1px solid var(--purple-500); outline-offset:1px;}
+  .add-task-row button{
+    padding:11px 18px;
+    border-radius:11px;
+    background:var(--grad-brand);
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+    flex-shrink:0;
+    transition:transform .25s ease;
+  }
+  .add-task-row button:hover{transform:translateY(-1px);}
+
+  .date-row{
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:12px;
+  }
+  .date-row label{
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--mist-dim);
+    letter-spacing:0.02em;
+    flex-shrink:0;
+  }
+  .date-row input[type="date"]{
+    flex:1;
+    padding:9px 12px;
+    border-radius:10px;
+    border:1px solid var(--line);
+    background:var(--glass);
+    color:var(--white);
+    font-size:12.5px;
+    font-family:var(--font-body);
+    color-scheme:dark;
+  }
+  .date-row input[type="date"]:focus{outline:1px solid var(--purple-500); outline-offset:1px;}
+
+  .task-due{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:var(--font-mono);
+    font-size:10px;
+    color:var(--mist-dim);
+    margin-bottom:6px;
+  }
+  .task-due.overdue{color:#ffb3c6;}
+  .task-due.today{color:var(--pink-400);}
+
+  .interval-row{
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:6px;
+  }
+  .interval-row label{
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--mist-dim);
+    letter-spacing:0.02em;
+    flex-shrink:0;
+  }
+  .interval-row select{
+    flex:1;
+    padding:9px 12px;
+    border-radius:10px;
+    border:1px solid var(--line);
+    background:var(--glass);
+    color:var(--white);
+    font-size:12.5px;
+    font-family:var(--font-body);
+  }
+  .interval-row select:focus{outline:1px solid var(--purple-500); outline-offset:1px;}
+  .interval-note{
+    font-size:10.5px;
+    color:var(--mist-dim);
+    line-height:1.4;
+    margin-bottom:16px;
+  }
+  .class-code-banner{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 14px;
+    margin-bottom:14px;
+    border-radius:12px;
+    background:var(--glass);
+    border:1px solid var(--line);
+    font-size:12.5px;
+    color:var(--white);
+  }
+  .class-code-banner input{
+    flex:1;
+    background:var(--bg-void);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:8px 10px;
+    color:var(--white);
+    font-family:var(--font-mono);
+    font-size:13px;
+  }
+  .class-code-banner strong{
+    font-family:var(--font-mono);
+    letter-spacing:2px;
+    color:var(--pink-400);
+  }
+  .task-interval{
+    font-family:var(--font-mono);
+    font-size:10px;
+    color:var(--mist-dim);
+    margin-bottom:9px;
+  }
+  .task-timer{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--blue-300);
+    background:rgba(56,189,248,0.1);
+    border:1px solid rgba(56,189,248,0.25);
+    border-radius:20px;
+    padding:4px 10px;
+    margin-bottom:10px;
+  }
+  .task-timer::before{
+    content:'';
+    width:6px; height:6px; border-radius:50%;
+    background:var(--blue-300);
+    box-shadow:0 0 8px var(--blue-300);
+    animation:pulse-dot 1.8s ease-in-out infinite;
+    flex-shrink:0;
+  }
+
+  .task-counter{
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--mist-dim);
+    letter-spacing:0.03em;
+    margin-bottom:16px;
+  }
+  .task-empty{
+    font-size:12.5px;
+    color:var(--mist-dim);
+    text-align:center;
+    padding:18px 10px;
+    border:1px dashed var(--line);
+    border-radius:14px;
+  }
+
+  .app-task{
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 16px;
+    margin-bottom:10px;
+    transition:border-color .35s ease, background .35s ease;
+  }
+  .app-task.danger{border-color:rgba(251,69,112,0.4); background:rgba(251,69,112,0.07);}
+  .app-task.active{border-color:rgba(56,189,248,0.4); background:rgba(56,189,248,0.07);}
+  .app-task.complete{border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.08);}
+  .app-task.failed{border-color:rgba(251,69,112,0.45); background:rgba(251,69,112,0.09);}
+  .app-task .top{display:flex; justify-content:space-between; align-items:center; margin-bottom:9px;}
+  .app-task .top span:first-child{font-size:13.5px; font-weight:600;}
+  .app-task.danger .top span:first-child{color:#ffb3c6;}
+  .app-task.active .top span:first-child{color:var(--blue-300);}
+  .app-task.complete .top span:first-child{color:#6ee7b7;}
+  .app-task.failed .top span:first-child{color:#ffb3c6;}
+  .app-task .top span:last-child{font-family:var(--font-mono); font-size:10.5px; color:var(--mist-dim);}
+  .app-task .start-btn{
+    margin-top:11px;
+    width:100%;
+    padding:9px;
+    border-radius:10px;
+    background:var(--grad-brand);
+    color:#fff;
+    font-size:12.5px;
+    font-weight:600;
+    transition:transform .25s ease, opacity .25s ease;
+  }
+  .app-task .start-btn:hover{transform:translateY(-1px);}
+  .app-task .remove-btn{
+    background:transparent;
+    border:1px solid var(--line);
+    color:var(--mist-dim);
+    margin-top:8px;
+  }
+  .app-task .remove-btn:hover{
+    border-color:#fb4570;
+    color:#fb4570;
+    transform:none;
+  }
+  .app-task .in-progress-tag{
+    font-family:var(--font-mono);
+    font-size:10px;
+    color:var(--blue-300);
+    margin-top:9px;
+    margin-bottom:6px;
+  }
+  .app-task .complete-tag{
+    margin-top:9px;
+    display:flex; align-items:center; gap:6px;
+    font-size:12px; color:#6ee7b7; font-weight:600;
+  }
+  .app-task .complete-tag svg{width:15px; height:15px;}
+  .app-task .failed-tag{
+    margin-top:9px;
+    display:flex; align-items:center; gap:6px;
+    font-size:12px; color:#ffb3c6; font-weight:600;
+  }
+  .app-task .failed-tag svg{width:15px; height:15px;}
+
+  .app-notification{
+    background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3);
+    border-radius:13px; padding:12px 14px; margin-bottom:14px;
+    display:flex; gap:10px; align-items:flex-start;
+    animation:alert-in .5s var(--ease) both;
+  }
+  .app-notification.app-notification-out{
+    animation:alert-out .3s ease forwards;
+  }
+  .app-notification .dot{
+    width:28px; height:28px; border-radius:9px; flex-shrink:0;
+    background:linear-gradient(135deg,var(--blue-400),var(--purple-500));
+    display:flex; align-items:center; justify-content:center;
+  }
+  .app-notification .dot svg{width:14px; height:14px;}
+  .app-notification strong{font-size:12px; display:block; margin-bottom:2px;}
+  .app-notification span{font-size:11px; color:var(--mist);}
+
+  .app-alarm-banner{
+    display:none;
+    background:var(--grad-alarm);
+    border-radius:13px; padding:14px 16px; margin-bottom:14px;
+    align-items:center; gap:12px;
+    box-shadow:0 10px 30px -8px rgba(251,69,112,0.6);
+  }
+  .app-alarm-banner.show{
+    display:flex;
+    animation:alarm-pop .5s var(--ease);
+  }
+  @keyframes alarm-pop{
+    0%{opacity:0; transform:translateY(16px) scale(0.95);}
+    60%{opacity:1; transform:translateY(-3px) scale(1.02);}
+    100%{opacity:1; transform:translateY(0) scale(1);}
+  }
+  .app-alarm-banner .ring{
+    width:36px; height:36px; border-radius:50%;
+    background:rgba(255,255,255,0.2);
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+    animation:sonar 1.6s ease-out infinite;
+  }
+  .app-alarm-banner .ring svg{width:18px; height:18px;}
+  .app-alarm-banner strong{font-size:13px; display:block;}
+  .app-alarm-banner span{font-size:11px; color:rgba(255,255,255,0.9);}
+  .app-alarm-banner #appAlarmText{flex:1; min-width:0;}
+  .alarm-stop-btn{
+    flex-shrink:0;
+    background:rgba(255,255,255,0.22);
+    color:#fff;
+    font-family:var(--font-body);
+    font-weight:600;
+    font-size:12px;
+    padding:8px 14px;
+    border-radius:100px;
+    border:1px solid rgba(255,255,255,0.4);
+    transition:background .2s ease, transform .2s ease;
+  }
+  .alarm-stop-btn:hover{background:rgba(255,255,255,0.34); transform:translateY(-1px);}
+
+  .app-status-chip{
+    font-family:var(--font-mono); font-size:9.5px; padding:4px 9px; border-radius:20px;
+    background:rgba(56,189,248,0.14); color:var(--blue-300); border:1px solid rgba(56,189,248,0.25);
+  }
+
+  /* ===================== FAIL POPUP ===================== */
+  .fail-modal{
+    position:fixed; inset:0; z-index:600;
+    background:rgba(5,3,12,0.82);
+    backdrop-filter:blur(8px);
+    opacity:0; pointer-events:none;
+    display:flex; align-items:center; justify-content:center;
+    padding:20px;
+    transition:opacity .35s var(--ease);
+  }
+  .fail-modal.open{opacity:1; pointer-events:auto;}
+  .fail-card{
+    width:100%; max-width:360px;
+    background:linear-gradient(160deg, #241030, #150a20);
+    border:1px solid rgba(251,69,112,0.35);
+    border-radius:26px;
+    box-shadow:0 40px 100px -20px rgba(251,69,112,0.5);
+    padding:30px 26px 26px;
+    text-align:center;
+    transform:translateY(18px) scale(0.97);
+    transition:transform .4s var(--ease);
+  }
+  .fail-modal.open .fail-card{transform:translateY(0) scale(1);}
+  .fail-icon{
+    width:52px; height:52px; border-radius:50%;
+    background:var(--grad-alarm);
+    display:flex; align-items:center; justify-content:center;
+    margin:0 auto 16px;
+    box-shadow:0 10px 30px -8px rgba(251,69,112,0.7);
+  }
+  .fail-icon svg{width:24px; height:24px;}
+  .fail-card h3{
+    font-family:var(--font-display); font-size:19px; font-weight:600; margin-bottom:10px;
+  }
+  .fail-card p{font-size:13.5px; color:var(--mist); margin-bottom:22px; line-height:1.55;}
+  .fail-card .btn{width:100%;}
+
+  /* ===================== INFO MODALS ===================== */
+  .modal-overlay{
+    position:fixed; inset:0; z-index:400;
+    background:rgba(5,3,12,0.72);
+    backdrop-filter:blur(6px);
+    opacity:0; pointer-events:none;
+    display:flex; align-items:center; justify-content:center;
+    padding:24px;
+    transition:opacity .35s var(--ease);
+  }
+  .modal-overlay.open{opacity:1; pointer-events:auto;}
+  .modal-panel{
+    width:100%; max-width:640px;
+    max-height:82vh;
+    background:var(--bg-deep);
+    border:1px solid var(--line);
+    border-radius:var(--radius-lg);
+    box-shadow:0 40px 100px -20px rgba(109,40,217,0.5);
+    overflow:hidden;
+    display:flex; flex-direction:column;
+    transform:translateY(24px) scale(0.98);
+    transition:transform .4s var(--ease);
+  }
+  .modal-overlay.open .modal-panel{transform:translateY(0) scale(1);}
+  .modal-head{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px 26px;
+    border-bottom:1px solid var(--line);
+    flex-shrink:0;
+  }
+  .modal-head h3{font-family:var(--font-display); font-size:19px; font-weight:600;}
+  .modal-close{
+    width:34px; height:34px; border-radius:10px;
+    background:var(--glass); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--white); font-size:16px; line-height:1;
+    transition:background .25s ease, border-color .25s ease, transform .25s ease;
+  }
+  .modal-close:hover{background:var(--glass-strong); border-color:rgba(248,247,252,0.25); transform:rotate(90deg);}
+  .modal-body{
+    padding:26px 28px 32px;
+    overflow-y:auto;
+    font-size:14.5px;
+    color:var(--mist);
+    line-height:1.7;
+  }
+  .modal-body .eyebrow{margin-bottom:14px;}
+  .modal-body h4{
+    font-family:var(--font-display);
+    font-size:15.5px; font-weight:600;
+    color:var(--white);
+    margin:22px 0 8px;
+  }
+  .modal-body h4:first-child{margin-top:0;}
+  .modal-body p{margin-bottom:12px;}
+  .modal-body ul{margin:0 0 12px; padding-left:20px;}
+  .modal-body li{margin-bottom:6px; list-style:disc; color:var(--mist);}
+  .modal-body strong{color:var(--white);}
+  .modal-body::-webkit-scrollbar{width:7px;}
+  .modal-body::-webkit-scrollbar-thumb{background:var(--purple-700); border-radius:10px;}
+  .contact-row{
+    display:flex; align-items:center; gap:12px;
+    background:var(--glass); border:1px solid var(--line); border-radius:13px;
+    padding:12px 14px; margin-bottom:10px;
+  }
+  .contact-row .contact-icon{
+    width:34px; height:34px; border-radius:10px; flex-shrink:0;
+    background:var(--grad-brand); display:flex; align-items:center; justify-content:center;
+  }
+  .contact-row .contact-icon svg{width:16px; height:16px;}
+  .contact-row div{min-width:0;}
+  .contact-row span{display:block; font-size:10.5px; color:var(--mist-dim); font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.04em; margin-bottom:2px;}
+  .contact-row a{font-size:13.5px; color:var(--white); font-weight:600; word-break:break-all;}
+  .contact-row a:hover{color:var(--blue-300);}
+
+  /* ===================== ROLE SELECT ===================== */
+  .role-options{display:flex; flex-direction:column; gap:12px; margin-top:4px;}
+  .role-option{
+    text-align:left;
+    padding:16px 16px;
+    border-radius:16px;
+    border:1px solid var(--line);
+    background:var(--glass);
+    transition:border-color .25s ease, background .25s ease, transform .25s ease;
+  }
+  .role-option:hover{border-color:var(--purple-500); background:var(--glass-strong); transform:translateY(-1px);}
+  .role-option strong{display:block; font-family:var(--font-display); font-size:15.5px; margin-bottom:4px;}
+  .role-option span{display:block; font-size:12px; color:var(--mist-dim); line-height:1.5;}
+  .role-badge{
+    display:inline-flex; align-items:center; gap:6px;
+    font-family:var(--font-mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--mist-dim); background:var(--glass); border:1px solid var(--line);
+    border-radius:20px; padding:4px 10px; margin-right:8px;
+  }
+  .role-switch-btn{
+    font-family:var(--font-mono); font-size:10px; letter-spacing:.04em; text-transform:uppercase;
+    color:var(--mist-dim); background:none; border:1px solid var(--line);
+    border-radius:20px; padding:5px 10px; transition:color .25s ease, border-color .25s ease;
+  }
+  .role-switch-btn:hover{color:var(--white); border-color:var(--purple-500);}
+  .locked-due{
+    display:flex; align-items:center; gap:6px;
+    font-family:var(--font-mono); font-size:10px; color:var(--pink-400);
+    background:rgba(236,72,153,0.1); border:1px solid rgba(236,72,153,0.25);
+    border-radius:20px; padding:4px 10px; margin-bottom:9px;
+  }
+  .section-label{
+    font-family:var(--font-mono); font-size:10.5px; letter-spacing:.05em; text-transform:uppercase;
+    color:var(--mist-dim); margin:18px 0 10px;
+  }
+  .section-label:first-child{margin-top:0;}
+  .teacher-task-row{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    background:var(--glass); border:1px solid var(--line); border-radius:13px;
+    padding:12px 14px; margin-bottom:10px;
+  }
+  .teacher-task-row .t-name{font-size:13.5px; font-weight:600; margin-bottom:3px;}
+  .teacher-task-row .t-due{font-family:var(--font-mono); font-size:10.5px; color:var(--mist-dim);}
+  .teacher-task-row button{
+    flex-shrink:0; width:30px; height:30px; border-radius:9px;
+    background:var(--glass); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--mist); transition:border-color .25s ease, color .25s ease;
+  }
+  .teacher-task-row button:hover{border-color:var(--alarm-red); color:#ffb3c6;}
+
+  /* ===================== TOAST ===================== */
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:28px;
+    transform:translateX(-50%) translateY(20px);
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    color:var(--white);
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.02em;
+    padding:13px 22px;
+    border-radius:100px;
+    box-shadow:0 14px 40px -10px rgba(0,0,0,0.6);
+    z-index:300;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .35s var(--ease), transform .35s var(--ease);
+  }
+  .toast.show{
+    opacity:1;
+    transform:translateX(-50%) translateY(0);
+  }
+
+  /* ===================== RESPONSIVE ===================== */
+  @media (max-width: 980px){
+    .nav-links{display:none;}
+    .nav-toggle{display:flex;}
+    .mobile-menu{display:flex;}
+    .menu-overlay{display:block;}
+    .hero-grid{grid-template-columns:1fr; text-align:center;}
+    .hero-copy p{margin-left:auto; margin-right:auto;}
+    .hero-actions{justify-content:center;}
+    .trust-row{justify-content:center;}
+    .platform-row{justify-content:center;}
+    .phone-wrap{margin-top:20px;}
+    .feature-grid{grid-template-columns:repeat(2,1fr);}
+    .how-track{grid-template-columns:1fr; gap:44px;}
+    .how-track::before{display:none;}
+    .demo-grid{grid-template-columns:1fr; max-width:320px; margin:0 auto;}
+    .footer-top{flex-direction:column;}
+  }
+  @media (max-width: 560px){
+    .feature-grid{grid-template-columns:1fr;}
+    .cta-panel{padding:50px 22px;}
+    .waitlist-form{flex-direction:column;}
+    .waitlist-form button{width:100%;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">
+        <img src="data:image/png;base64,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" alt="AUTOMATED logo" class="logo-img">
+      </span>
+      AUTOMATED
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#demo">Screenshots</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="#waitlist" class="btn btn-primary btn-sm">Launch App</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features">Features</a>
+  <a href="#how">How it Works</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#demo">Screenshots</a>
+  <a href="#waitlist" class="btn btn-primary" style="margin-top:10px;">Launch App</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="radar-bg">
+    <div class="ring"></div><div class="ring"></div><div class="ring"></div>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-copy reveal in-view">
+      <span class="eyebrow">Status: Monitoring assignments</span>
+      <h1>Never Miss Another <span class="grad-text">Assignment</span> Again</h1>
+      <p>AUTOMATED quietly watches your workload, nudges you before deadlines creep up, and sounds a real alarm if you're still avoiding that essay.</p>
+      <div class="hero-actions">
+        <a href="#waitlist" class="btn btn-primary">Launch AUTOMATED</a>
+        <a href="#how" class="btn btn-ghost">See How It Works</a>
+      </div>
+      <div class="platform-row">
+        <span class="platform-label">Works on</span>
+        <div class="platform-badges">
+          <span class="platform-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 5.5l7.5-1v6.9H3V5.5zm0 13l7.5 1.05v-6.85H3v5.8zm8.4-15.1L21 2v9.4h-9.6V3.4zm0 10.15H21V21l-9.6-1.35v-6.1z" fill="currentColor"/></svg>
+            Windows
+          </span>
+          <span class="platform-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c-1 2-1.5 3.4-1.2 5.2.2 1-.4 1.6-1 2.4C8.6 11.2 8 12.6 8 14.3c0 1 .2 1.9.6 2.7-.9.2-1.6.7-2 1.3-.5.7-.4 1.4.3 1.7.9.4 2 0 2.9-.5.9.7 2.1 1.1 3.2 1.1s2.3-.4 3.2-1.1c.9.5 2 .9 2.9.5.7-.3.8-1 .3-1.7-.4-.6-1.1-1.1-2-1.3.4-.8.6-1.7.6-2.7 0-1.7-.6-3.1-1.8-4.7-.6-.8-1.2-1.4-1-2.4.3-1.8-.2-3.2-1.2-5.2z" fill="currentColor"/></svg>
+            Linux
+          </span>
+          <span class="platform-badge">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="2" width="10" height="20" rx="2" stroke="currentColor" stroke-width="2"/><line x1="7" y1="18" x2="17" y2="18" stroke="currentColor" stroke-width="2"/></svg>
+            Mobile
+          </span>
+        </div>
+      </div>
+      <div class="trust-row">
+        <div class="avatar-stack">
+          <span>JM</span><span>AL</span><span>RK</span><span>+</span>
+        </div>
+        <small>Used by students at 40+ schools already</small>
+      </div>
+    </div>
+
+    <div class="phone-wrap reveal in-view">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-notch"></div>
+          <div class="screen-header">
+            <span class="app-name">Automated</span>
+            <span class="status-chip">Live</span>
+          </div>
+          <div class="screen-greeting">
+            <h4>Hey Maya 👋</h4>
+            <p>3 assignments need attention</p>
+          </div>
+
+          <div class="task-card">
+            <div class="top"><span>Chem Lab Report</span><span>70%</span></div>
+            <div class="bar blue"><i></i></div>
+          </div>
+          <div class="task-card">
+            <div class="top"><span>History Reading</span><span>35%</span></div>
+            <div class="bar pink"><i></i></div>
+          </div>
+          <div class="task-card danger">
+            <div class="top"><span>Essay — Not Started</span><span>8%</span></div>
+            <div class="bar red"><i></i></div>
+          </div>
+
+          <div class="float-alert">
+            <span class="dot">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 6v6l4 2" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/></svg>
+            </span>
+            <div>
+              <strong>Alarm Activated</strong>
+              <span>Essay due in 2 hours — time to start.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Core system</span>
+      <h2>Built to catch what you'd rather ignore</h2>
+      <p>Four systems working together so nothing slips through unnoticed.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card reveal">
+        <div class="f-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Smart Detection</h3>
+        <p>Scans your classes and calendars to spot assignments before they turn into emergencies.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="f-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13.7 21a2 2 0 0 1-3.4 0" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Intelligent Reminders</h3>
+        <p>Timed nudges that adjust to how close the deadline is and how much you've actually finished.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="f-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#fff" stroke-width="2"/><path d="M12 9v4l3 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M9 2h6M12 2v2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Alarm System That Works</h3>
+        <p>The alarm rings the instant a reminder interval is reached — no waiting around, no snoozing past it unnoticed.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="f-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15v-4M12 15V7M16 15v-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Progress Tracking</h3>
+        <p>A running view of every assignment's status, so you always know exactly where you stand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="how" id="how">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The escalation path</span>
+      <h2>From quiet nudge to full alarm</h2>
+      <p>The response only gets louder if you keep putting it off.</p>
+    </div>
+
+    <div class="how-track">
+      <div class="how-step reveal">
+        <span class="how-tag"><i></i>DETECT</span>
+        <h3>We spot the gap</h3>
+        <p>AUTOMATED checks your assignments against what's actually been submitted or started.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="how-tag"><i></i>REMIND</span>
+        <h3>You get a nudge</h3>
+        <p>A calm, well-timed notification lands before the deadline gets dangerously close.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="how-tag"><i></i>ALARM</span>
+        <h3>It won't let you forget</h3>
+        <p>Still untouched? The alarm kicks in — impossible to sleep through, easy to dismiss by starting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DEMO ===================== -->
+<section class="demo" id="demo">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Inside the app</span>
+      <h2>Watch the escalation in action</h2>
+      <p>Three moments from the same assignment, start to finish.</p>
+    </div>
+
+    <div class="demo-grid">
+      <div class="reveal">
+        <div class="demo-phone">
+          <div class="mini-screen">
+            <div class="mini-noti">
+              <strong>Unfinished Assignment Detected</strong>
+              <span>Math Homework due in 2 hours</span>
+            </div>
+            <div class="mini-noti" style="opacity:.6;">
+              <strong>Reminder</strong>
+              <span>Essay — 8% complete</span>
+            </div>
+            <div class="mini-noti" style="opacity:.35;">
+              <strong>Daily Summary</strong>
+              <span>2 tasks pending review</span>
+            </div>
+          </div>
+        </div>
+        <div class="demo-label">
+          <span>STEP 01</span>
+          <h4>The reminder lands</h4>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="demo-phone">
+          <div class="mini-screen">
+            <div class="mini-alarm">
+              <div class="alarm-ring">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#fff" stroke-width="2"/><path d="M12 9v4l3 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <p>Alarm Activated — time to finish your assignment</p>
+            </div>
+          </div>
+        </div>
+        <div class="demo-label">
+          <span>STEP 02</span>
+          <h4>Right on time, the alarm rings</h4>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="demo-phone">
+          <div class="mini-screen">
+            <div class="mini-success">
+              <div class="check-badge">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <p>Essay marked complete — nice work.</p>
+            </div>
+          </div>
+        </div>
+        <div class="demo-label">
+          <span>STEP 03</span>
+          <h4>You start, the alarm stands down</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA / LAUNCH ===================== -->
+<section class="cta" id="waitlist">
+  <div class="container">
+    <div class="cta-panel reveal">
+      <h2>Stop losing points to forgotten work</h2>
+      <p>AUTOMATED is live — add your real assignments and it'll start tracking them right now.</p>
+
+      <div class="enter-app-box" id="enterAppBox" style="display:block;">
+        <button type="button" class="btn-enter-app" id="enterAppBtn">
+          Launch AUTOMATED
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <span class="trust-text">FREE TO USE · YOUR ASSIGNMENTS STAY ON THIS DEVICE</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ROLE SELECT MODAL ===================== -->
+<div class="app-modal" id="roleModal">
+  <div class="ict-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <path class="ict-trace" d="M0 120 H260 V60 H520 V180 H760" />
+      <path class="ict-trace blue" d="M1440 90 H1180 V210 H900 V90 H720" />
+      <path class="ict-trace pink" d="M0 780 H180 V860 H460 V740 H700" />
+      <path class="ict-trace" d="M1440 760 H1240 V680 H980 V820 H760" />
+      <path class="ict-trace blue" d="M120 400 V300 H340 V460 H560" />
+      <path class="ict-trace pink" d="M1320 420 V320 H1120 V500 H900" />
+      <path class="ict-trace" d="M60 560 V640 H260 V560 H440" />
+      <path class="ict-trace blue" d="M1380 560 V640 H1180 V520 H1000" />
+      <path class="ict-trace" d="M700 40 V160" />
+      <path class="ict-trace pink" d="M740 860 V760" />
+      <rect class="ict-chip" x="500" y="130" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="1140" y="160" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="420" y="700" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="1160" y="640" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="220" y="440" width="60" height="60" rx="6" />
+      <circle class="ict-node ict-pulse" cx="260" cy="120" r="4.5" />
+      <circle class="ict-node blue ict-pulse d2" cx="1180" cy="90" r="4.5" />
+      <circle class="ict-node pink ict-pulse d1" cx="180" cy="780" r="4.5" />
+      <circle class="ict-node ict-pulse d3" cx="1240" cy="760" r="4.5" />
+      <circle class="ict-node blue ict-pulse d4" cx="340" cy="400" r="4.5" />
+      <circle class="ict-node pink ict-pulse d2" cx="1120" cy="420" r="4.5" />
+      <circle class="ict-node ict-pulse d1" cx="260" cy="560" r="4.5" />
+      <circle class="ict-node blue ict-pulse d3" cx="1180" cy="640" r="4.5" />
+      <circle class="ict-node pink ict-pulse d4" cx="700" cy="160" r="4.5" />
+      <circle class="ict-node ict-pulse" cx="740" cy="760" r="4.5" />
+      <text class="ict-bit" x="60" y="240" font-size="13">01001</text>
+      <text class="ict-bit" x="1250" y="270" font-size="13">10110</text>
+      <text class="ict-bit" x="90" y="520" font-size="13">11010</text>
+      <text class="ict-bit" x="1300" y="480" font-size="13">00101</text>
+      <text class="ict-bit" x="600" y="220" font-size="13">&lt;/&gt;</text>
+      <text class="ict-bit" x="1000" y="720" font-size="13">01100</text>
+      <text class="ict-bit" x="360" y="850" font-size="13">10011</text>
+    </svg>
+  </div>
+  <div class="app-card" id="roleCard">
+    <div class="app-card-head">
+      <span class="app-name">Automated</span>
+      <button class="modal-close" id="closeRoleBtn" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="app-card-body">
+      <div class="app-greeting">
+        <h4>Who's using AUTOMATED? 👋</h4>
+        <p>Pick your role to continue — it decides what you can do inside the app.</p>
+      </div>
+      <div class="role-options">
+        <button type="button" class="role-option" id="chooseTeacherBtn">
+          <strong>👩‍🏫 I'm a Teacher</strong>
+          <span>Post assignments and set the exact deadline. No reminders on this side — that's the student's job.</span>
+        </button>
+        <button type="button" class="role-option" id="chooseStudentBtn">
+          <strong>🎒 I'm a Student</strong>
+          <span>Track your work and get reminders. Any deadline your teacher sets can't be changed — you just follow it.</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== APP MODAL ===================== -->
+<div class="app-modal" id="appModal">
+  <div class="ict-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <path class="ict-trace" d="M0 120 H260 V60 H520 V180 H760" />
+      <path class="ict-trace blue" d="M1440 90 H1180 V210 H900 V90 H720" />
+      <path class="ict-trace pink" d="M0 780 H180 V860 H460 V740 H700" />
+      <path class="ict-trace" d="M1440 760 H1240 V680 H980 V820 H760" />
+      <path class="ict-trace blue" d="M120 400 V300 H340 V460 H560" />
+      <path class="ict-trace pink" d="M1320 420 V320 H1120 V500 H900" />
+      <path class="ict-trace" d="M60 560 V640 H260 V560 H440" />
+      <path class="ict-trace blue" d="M1380 560 V640 H1180 V520 H1000" />
+      <path class="ict-trace" d="M700 40 V160" />
+      <path class="ict-trace pink" d="M740 860 V760" />
+      <rect class="ict-chip" x="500" y="130" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="1140" y="160" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="420" y="700" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="1160" y="640" width="60" height="60" rx="6" />
+      <rect class="ict-chip" x="220" y="440" width="60" height="60" rx="6" />
+      <circle class="ict-node ict-pulse" cx="260" cy="120" r="4.5" />
+      <circle class="ict-node blue ict-pulse d2" cx="1180" cy="90" r="4.5" />
+      <circle class="ict-node pink ict-pulse d1" cx="180" cy="780" r="4.5" />
+      <circle class="ict-node ict-pulse d3" cx="1240" cy="760" r="4.5" />
+      <circle class="ict-node blue ict-pulse d4" cx="340" cy="400" r="4.5" />
+      <circle class="ict-node pink ict-pulse d2" cx="1120" cy="420" r="4.5" />
+      <circle class="ict-node ict-pulse d1" cx="260" cy="560" r="4.5" />
+      <circle class="ict-node blue ict-pulse d3" cx="1180" cy="640" r="4.5" />
+      <circle class="ict-node pink ict-pulse d4" cx="700" cy="160" r="4.5" />
+      <circle class="ict-node ict-pulse" cx="740" cy="760" r="4.5" />
+      <text class="ict-bit" x="60" y="240" font-size="13">01001</text>
+      <text class="ict-bit" x="1250" y="270" font-size="13">10110</text>
+      <text class="ict-bit" x="90" y="520" font-size="13">11010</text>
+      <text class="ict-bit" x="1300" y="480" font-size="13">00101</text>
+      <text class="ict-bit" x="600" y="220" font-size="13">&lt;/&gt;</text>
+      <text class="ict-bit" x="1000" y="720" font-size="13">01100</text>
+      <text class="ict-bit" x="360" y="850" font-size="13">10011</text>
+    </svg>
+  </div>
+  <div class="app-card" id="appCard">
+    <div class="app-card-head">
+      <span class="app-name">Automated</span>
+      <div class="app-head-controls">
+        <button type="button" class="role-switch-btn" id="switchRoleBtn" title="Switch role">Switch role</button>
+        <button class="modal-close" id="soundToggleBtn" type="button" aria-label="Toggle reminder sound" title="Toggle reminder sound">
+          <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" style="display:none;"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M16 9l5 6M21 9l-5 6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <button class="modal-close" data-close-app aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="app-card-body" id="appCardBody">
+      <div class="app-greeting">
+        <h4 id="appGreetingTitle">Welcome in 👋</h4>
+        <p id="appGreetingSub">Add your real assignments below and AUTOMATED will start tracking them.</p>
+      </div>
+
+      <div class="notif-permission" id="notifPermissionRow" style="display:none;">
+        <span>Get reminders as desktop popups too</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="enableNotifBtn">Enable</button>
+      </div>
+
+      <!-- ---- TEACHER VIEW: post an assignment + exact deadline, no reminders ---- -->
+      <div id="teacherView" style="display:none;">
+        <div class="class-code-banner" id="classCodeBanner" style="display:none;">
+          <span>Class code: <strong id="classCodeText">------</strong></span>
+          <button type="button" class="btn btn-ghost btn-sm" id="copyClassCodeBtn">Copy</button>
+        </div>
+        <p class="interval-note" id="serverStatusNote" style="display:none;"></p>
+        <form class="add-task-row" id="addTeacherTaskForm">
+          <input type="text" id="teacherTaskInput" placeholder="e.g. Math Homework, Essay draft..." maxlength="60" aria-label="Assignment name">
+          <button type="submit">Post</button>
+        </form>
+        <div class="date-row">
+          <label for="teacherDueDateInput">Deadline</label>
+          <input type="date" id="teacherDueDateInput" aria-label="Deadline date" required>
+        </div>
+        <p class="interval-note">Teachers only set the exact deadline — students see it and can't change it. No reminders are sent to teachers.</p>
+        <p class="task-counter" id="teacherTaskCounter">No assignments posted yet — add one above.</p>
+        <div id="teacherTaskList"></div>
+      </div>
+
+      <!-- ---- STUDENT VIEW: teacher deadlines (locked) + own tasks (full control) ---- -->
+      <div id="studentView" style="display:none;">
+        <div class="class-code-banner" id="joinClassRow">
+          <input type="text" id="joinClassCodeInput" placeholder="Enter class code from your teacher" maxlength="6" aria-label="Class code" style="text-transform:uppercase;">
+          <button type="button" class="btn btn-ghost btn-sm" id="joinClassBtn">Join class</button>
+        </div>
+        <p class="interval-note" id="joinClassStatus" style="display:none;"></p>
+        <form class="add-task-row" id="addTaskForm">
+          <input type="text" id="taskInput" placeholder="e.g. Math Homework, Essay draft..." maxlength="60" aria-label="Assignment name">
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="date-row" id="dueDateRow">
+          <label for="dueDateInput">Due date</label>
+          <input type="date" id="dueDateInput" aria-label="Due date">
+        </div>
+
+        <div class="interval-row">
+          <label for="intervalSelect">Remind me every</label>
+          <select id="intervalSelect" aria-label="Reminder interval">
+            <option value="1">1 minute</option>
+            <option value="5">5 minutes</option>
+            <option value="15">15 minutes</option>
+            <option value="30">30 minutes</option>
+            <option value="60" selected>1 hour</option>
+            <option value="120">2 hours</option>
+            <option value="180">3 hours</option>
+            <option value="240">4 hours</option>
+            <option value="360">6 hours</option>
+            <option value="720">12 hours</option>
+            <option value="1440">24 hours</option>
+          </select>
+        </div>
+        <p class="interval-note">Reminders stay silent until you click "Start Working," then repeat at your chosen interval right up until the due date. Assignments your teacher posted appear automatically below with their deadline locked — you only choose how often you're reminded.</p>
+
+        <p class="task-counter" id="taskCounter">No assignments yet — add one above.</p>
+
+        <div id="appNotificationSlot"></div>
+
+        <div class="app-alarm-banner" id="appAlarmBanner">
+          <span class="ring">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 6v6l4 2" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/></svg>
+          </span>
+          <div id="appAlarmText">
+            <strong>Alarm Activated</strong>
+            <span>Time to finish your assignment!</span>
+          </div>
+          <button type="button" class="alarm-stop-btn" id="stopAlarmBtn">Stop</button>
+        </div>
+
+        <div id="taskList"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<audio id="notifySound" src="sounds/notify.mp3" preload="auto"></audio>
+<audio id="alarmSound" src="sounds/alarm.mp3" preload="auto" loop></audio>
+
+<!-- ===================== FAIL POPUP ===================== -->
+<div class="fail-modal" id="failModal">
+  <div class="fail-card">
+    <div class="fail-icon">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5M12 16h.01" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="1.6"/></svg>
+    </div>
+    <h3>Deadline Missed</h3>
+    <p id="failModalText">This assignment wasn't marked complete before its due date.</p>
+    <button class="btn btn-primary" data-close-fail>Got it</button>
+  </div>
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="pricing">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark">
+            <img src="data:image/png;base64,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" alt="AUTOMATED logo" class="logo-img">
+          </span>
+          AUTOMATED
+        </a>
+        <p>The system assignment reminder that escalates when you don't.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="#how">How it Works</a>
+          <a href="#demo">Screenshots</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="javascript:void(0)" class="js-modal" data-modal="modal-about">About</a>
+          <a href="javascript:void(0)" class="js-modal" data-modal="modal-contact">Contact</a>
+          <a href="javascript:void(0)" class="js-modal" data-modal="modal-contact">Support</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="javascript:void(0)" class="js-modal" data-modal="modal-privacy">Privacy</a>
+          <a href="javascript:void(0)" class="js-modal" data-modal="modal-terms">Terms</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 AUTOMATED. All rights reserved.</small>
+      <div class="socials">
+        <a href="javascript:void(0)" class="js-placeholder" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none"><path d="M23 4.4c-.8.4-1.7.6-2.6.8 1-.6 1.7-1.5 2-2.6-.9.5-1.9.9-3 1.1a4.5 4.5 0 0 0-7.6 4.1 12.7 12.7 0 0 1-9.2-4.7 4.5 4.5 0 0 0 1.4 6 4.4 4.4 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1 19.5 12.7 12.7 0 0 0 7.9 21.5c8.3 0 12.8-6.9 12.8-12.8v-.6c.9-.6 1.6-1.4 2.3-2.3z" stroke="#f8f7fc" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
+        <a href="javascript:void(0)" class="js-placeholder" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#f8f7fc" stroke-width="1.4"/><circle cx="12" cy="12" r="4" stroke="#f8f7fc" stroke-width="1.4"/><circle cx="17.3" cy="6.7" r="1.1" fill="#f8f7fc"/></svg></a>
+        <a href="javascript:void(0)" class="js-placeholder" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5c.3 0 .6 0 .9.1" stroke="#f8f7fc" stroke-width="1.4" stroke-linecap="round"/><path d="M14 3c0 2.5 2 4.5 4.5 4.5" stroke="#f8f7fc" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== INFO MODALS ===================== -->
+<div class="modal-overlay" id="modal-about">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h3>About AUTOMATED</h3>
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <span class="eyebrow">Who we are</span>
+      <p>AUTOMATED System Assignment Reminder is a cross-platform application developed by ICT students of Balayan Senior High School, available on Windows, Linux, and mobile devices. The system helps students remember and complete their assignments on time by sending scheduled reminders and notifications.</p>
+      <p>Teachers can upload assignments, set due dates, and provide instructions, while students receive reminders based on their preferred schedule (every 30 minutes, 1 hour, or 2 hours). Reminders continue until the assignment is marked as completed.</p>
+      <h4>The goal of AUTOMATED is to:</h4>
+      <ul>
+        <li>Reduce forgotten assignments</li>
+        <li>Improve students' time management</li>
+        <li>Help teachers communicate deadlines more efficiently</li>
+        <li>Create a more organized learning environment</li>
+      </ul>
+      <p>This project was created as part of the requirements for the subject English for Academic and Professional Purposes.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-privacy">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h3>Privacy Policy</h3>
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <span class="eyebrow">Last Updated: July 2026</span>
+      <p>AUTOMATED values your privacy. This project only collects information necessary for the operation of the assignment reminder system.</p>
+      <h4>Information We May Collect</h4>
+      <ul>
+        <li>Student name</li>
+        <li>School email address</li>
+        <li>Class information</li>
+        <li>Assignment completion status</li>
+        <li>Reminder preferences</li>
+      </ul>
+      <h4>How We Use Your Information</h4>
+      <p>Your information is used only to:</p>
+      <ul>
+        <li>Deliver assignment reminders</li>
+        <li>Notify students about deadlines</li>
+        <li>Allow teachers to manage assignments</li>
+        <li>Improve the application's performance</li>
+      </ul>
+      <h4>Data Protection</h4>
+      <p>We do not sell, trade, or share your personal information with third parties. All collected information is intended solely for educational purposes.</p>
+      <h4>Your Rights</h4>
+      <p>Users may request correction or removal of their personal information through their teacher or school administrator.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-terms">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h3>Terms and Conditions</h3>
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <span class="eyebrow">Terms of Service</span>
+      <p>By using AUTOMATED, you agree to the following:</p>
+      <h4>User Responsibilities</h4>
+      <ul>
+        <li>Provide accurate information.</li>
+        <li>Use the application for educational purposes only.</li>
+        <li>Do not misuse or interfere with the system.</li>
+      </ul>
+      <h4>Teacher Responsibilities</h4>
+      <p>Teachers are responsible for posting correct assignments, instructions, and deadlines.</p>
+      <h4>Student Responsibilities</h4>
+      <p>Students are responsible for checking notifications and completing assignments before their deadlines.</p>
+      <h4>Availability</h4>
+      <p>Although the system is designed to provide reliable reminders, uninterrupted service cannot always be guaranteed due to internet connectivity or technical issues.</p>
+      <h4>Changes</h4>
+      <p>The developers may improve or update the application and these terms whenever necessary.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-contact">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h3>Contact &amp; Support</h3>
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <span class="eyebrow">We're here to help</span>
+      <p>Running into a bug, or have a question about how AUTOMATED works? Reach out through either of these:</p>
+
+      <div class="contact-row">
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3V6z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 6l9 7 9-7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div>
+          <span>Email</span>
+          <a href="mailto:automatedsystemassignmentremin@gmail.com">automatedsystemassignmentremin@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.5 21 3 14.5 3 6a2 2 0 0 1 1-2z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <div>
+          <span>Phone / SMS</span>
+          <a href="tel:09361869204">0936 186 9204</a>
+        </div>
+      </div>
+
+      <p>Teachers: if a student reports a wrong deadline, it can only be corrected from the Teacher view. Students: if a reminder never went off, check that notifications are enabled and the sound icon at the top of the app isn't muted.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">This link isn't active yet</div>
+
+<script>
+  // ---- Backend server URL ----
+  // This app and its server are deployed together (server serves this file
+  // from its public/ folder), so it always talks to whatever origin it was
+  // loaded from. No manual configuration needed.
+  window.AUTOMATED_API_URL = window.location.origin;
+</script>
+<script>
+  // Navbar scroll state
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile menu
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuOverlay = document.getElementById('menuOverlay');
+  function closeMenu(){
+    mobileMenu.classList.remove('open');
+    menuOverlay.classList.remove('open');
+  }
+  navToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    menuOverlay.classList.toggle('open');
+  });
+  menuOverlay.addEventListener('click', closeMenu);
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Info modals (About / Privacy / Terms)
+  document.querySelectorAll('.js-modal').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const modal = document.getElementById(el.dataset.modal);
+      if (modal) {
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+    });
+  });
+  function closeAllModals(){
+    document.querySelectorAll('.modal-overlay.open').forEach(m => m.classList.remove('open'));
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.modal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) closeAllModals();
+    });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(btn => {
+    btn.addEventListener('click', closeAllModals);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllModals();
+  });
+
+  // Placeholder links (social icons, footer legal/company links) — not live yet
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  document.querySelectorAll('.js-placeholder').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const label = el.getAttribute('aria-label') || el.textContent.trim();
+      toast.textContent = `${label} isn't set up yet`;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    });
+  });
+
+  // ===================== LAUNCH -> LIVE APP =====================
+  const enterAppBtn = document.getElementById('enterAppBtn');
+
+  // ---- App modal ----
+  const appModal = document.getElementById('appModal');
+  const appCard = document.getElementById('appCard');
+  const appNotificationSlot = document.getElementById('appNotificationSlot');
+  const appAlarmBanner = document.getElementById('appAlarmBanner');
+  const appAlarmText = document.getElementById('appAlarmText');
+  const stopAlarmBtn = document.getElementById('stopAlarmBtn');
+  const appGreetingSub = document.getElementById('appGreetingSub');
+  const addTaskForm = document.getElementById('addTaskForm');
+  const taskInput = document.getElementById('taskInput');
+  const dueDateInput = document.getElementById('dueDateInput');
+  const intervalSelect = document.getElementById('intervalSelect');
+  const taskCounter = document.getElementById('taskCounter');
+  const taskList = document.getElementById('taskList');
+  const failModal = document.getElementById('failModal');
+  const failModalText = document.getElementById('failModalText');
+  const soundToggleBtn = document.getElementById('soundToggleBtn');
+  const soundOnIcon = document.getElementById('soundOnIcon');
+  const soundOffIcon = document.getElementById('soundOffIcon');
+  const notifPermissionRow = document.getElementById('notifPermissionRow');
+  const enableNotifBtn = document.getElementById('enableNotifBtn');
+
+  // ---------- Backend sync ----------
+  // Point this at your deployed server (see server/README.md). Leave blank
+  // to fall back to same-device-only mode using localStorage as before.
+  const API_BASE_URL = window.AUTOMATED_API_URL || '';
+  const CLASS_INFO_KEY = 'automated_class_info';   // teacher's {classId, joinCode, teacherToken}
+  const JOIN_INFO_KEY = 'automated_join_info';     // student's {studentId, classId, joinCode}
+
+  function loadClassInfo(){
+    try{ return JSON.parse(localStorage.getItem(CLASS_INFO_KEY)) || null; }catch(e){ return null; }
+  }
+  function saveClassInfo(info){
+    try{ localStorage.setItem(CLASS_INFO_KEY, JSON.stringify(info)); }catch(e){ /* ignore */ }
+  }
+  function loadJoinInfo(){
+    try{ return JSON.parse(localStorage.getItem(JOIN_INFO_KEY)) || null; }catch(e){ return null; }
+  }
+  function saveJoinInfo(info){
+    try{ localStorage.setItem(JOIN_INFO_KEY, JSON.stringify(info)); }catch(e){ /* ignore */ }
+  }
+
+  // ---------- Persistence keys (localStorage — same device/browser only) ----------
+  const ROLE_KEY = 'automated_role';
+  const TEACHER_KEY = 'automated_teacher_assignments';   // offline cache of teacher's posted list
+  const STUDENT_KEY = 'automated_student_assignments';
+
+  function loadTeacherAssignments(){
+    try{ return JSON.parse(localStorage.getItem(TEACHER_KEY)) || []; }catch(e){ return []; }
+  }
+  function saveTeacherAssignments(list){
+    try{ localStorage.setItem(TEACHER_KEY, JSON.stringify(list)); }catch(e){ /* storage unavailable — safe to ignore */ }
+  }
+  function loadStudentAssignments(){
+    try{ return JSON.parse(localStorage.getItem(STUDENT_KEY)) || []; }catch(e){ return []; }
+  }
+  function saveStudentAssignments(){
+    try{ localStorage.setItem(STUDENT_KEY, JSON.stringify(assignments)); }catch(e){ /* storage unavailable — safe to ignore */ }
+  }
+
+  // { id, name, status, intervalMinutes, intervalLabel, dueDate, nextReminderAt, source:'own'|'teacher', teacherId }
+  let assignments = loadStudentAssignments();
+  let nextId = assignments.reduce((max, a) => Math.max(max, (a.id || 0) + 1), 1);
+  const timers = {};          // id -> { notify, alarm }
+  let alarmingId = null;      // which assignment currently owns the alarm banner
+  let notificationHideTimer = null; // auto-dismisses the notification banner
+
+  // ---------- Sound (real audio files — see sounds/notify.mp3 and sounds/alarm.mp3) ----------
+  let soundEnabled = true;
+  const notifySoundEl = document.getElementById('notifySound');
+  const alarmSoundEl = document.getElementById('alarmSound');
+  let audioPrimed = false;
+  // Unlocks audio playback on mobile browsers by playing+pausing once in
+  // direct response to a user tap, before any timer-driven reminder tries to.
+  function primeAudio(){
+    if(audioPrimed) return;
+    audioPrimed = true;
+    [notifySoundEl, alarmSoundEl].forEach(el => {
+      if(!el) return;
+      const p = el.play();
+      if(p && p.then) p.then(() => { el.pause(); el.currentTime = 0; }).catch(() => {});
+    });
+  }
+  function playNotificationSound(){
+    if(!soundEnabled || !notifySoundEl) return;
+    try{ notifySoundEl.currentTime = 0; notifySoundEl.play().catch(() => {}); }catch(e){ /* ignore */ }
+  }
+  function playFailSound(){
+    if(!soundEnabled || !notifySoundEl) return;
+    try{ notifySoundEl.currentTime = 0; notifySoundEl.play().catch(() => {}); }catch(e){ /* ignore */ }
+  }
+
+  // ---- Alarm sound (the uploaded "radar" tone). Rings for up to 8 seconds
+  // per occurrence, or until stopped early with the Stop button. ----
+  let radarStopTimer = null;
+  function startRadarAlarm(){
+    stopRadarAlarm();
+    if(soundEnabled && alarmSoundEl){
+      try{ alarmSoundEl.currentTime = 0; alarmSoundEl.play().catch(() => {}); }catch(e){ /* ignore */ }
+    }
+    radarStopTimer = setTimeout(dismissAlarm, 8000);
+  }
+  function stopRadarAlarm(){
+    if(radarStopTimer){ clearTimeout(radarStopTimer); radarStopTimer = null; }
+    if(alarmSoundEl){
+      try{ alarmSoundEl.pause(); alarmSoundEl.currentTime = 0; }catch(e){ /* ignore */ }
+    }
+  }
+  // Ends the current alarm occurrence — used by the 5-second auto-stop, the
+  // Stop button, and whenever the task is marked complete or failed. Does not
+  // touch the task itself, so reminders keep recurring on schedule.
+  function dismissAlarm(){
+    stopRadarAlarm();
+    appAlarmBanner.classList.remove('show');
+    alarmingId = null;
+  }
+  stopAlarmBtn.addEventListener('click', dismissAlarm);
+
+  soundToggleBtn.addEventListener('click', () => {
+    primeAudio();
+    soundEnabled = !soundEnabled;
+    soundOnIcon.style.display = soundEnabled ? '' : 'none';
+    soundOffIcon.style.display = soundEnabled ? 'none' : '';
+    if(soundEnabled) playNotificationSound();
+  });
+
+  // ---------- Browser popup notifications ----------
+  function updateNotifPermissionRow(){
+    const supported = 'Notification' in window;
+    notifPermissionRow.style.display = (supported && Notification.permission === 'default') ? 'flex' : 'none';
+  }
+  updateNotifPermissionRow();
+  enableNotifBtn.addEventListener('click', () => {
+    if(!('Notification' in window)) return;
+    Notification.requestPermission().then((permission) => {
+      updateNotifPermissionRow();
+      if(permission === 'granted') subscribeToPush();
+    });
+  });
+  function showBrowserNotification(title, body){
+    if(!('Notification' in window) || Notification.permission !== 'granted') return;
+    // Routing through the service worker's showNotification (same path real
+    // push notifications use) makes the OS play its own default notification
+    // sound over the notification channel — separate from, and unaffected by,
+    // the media-volume audio the app's own alarm/notify sound files use.
+    const options = { body, icon: 'icon-192.png', badge: 'icon-192.png', tag: 'automated-alert', renotify: true };
+    if('serviceWorker' in navigator){
+      navigator.serviceWorker.ready.then(reg => reg.showNotification(title, options))
+        .catch(() => { try{ new Notification(title, options); }catch(e){ /* ignore */ } });
+    } else {
+      try{ new Notification(title, options); }catch(e){ /* ignore */ }
+    }
+  }
+
+  // ---------- Push notifications ----------
+  // Replace this with the public key printed by `web-push generate-vapid-keys`
+  // (see push-server/README.md). Push won't actually deliver anything until
+  // you're subscribed against a real key and a server is sending messages.
+  const VAPID_PUBLIC_KEY = 'REPLACE_WITH_YOUR_VAPID_PUBLIC_KEY';
+
+  function urlBase64ToUint8Array(base64String){
+    const padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+    const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+    const rawData = window.atob(base64);
+    return Uint8Array.from([...rawData].map(c => c.charCodeAt(0)));
+  }
+
+  async function subscribeToPush(){
+    if(!('serviceWorker' in navigator) || !('PushManager' in window)) return;
+    if(VAPID_PUBLIC_KEY.startsWith('REPLACE_WITH')) return; // no backend configured yet
+    try{
+      const registration = await navigator.serviceWorker.ready;
+      const subscription = await registration.pushManager.subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+      });
+      // Send the subscription to your push server so it can send messages later.
+      // See push-server/ for a minimal Node/Express example that accepts this.
+      await fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(subscription)
+      }).catch(() => { /* no backend reachable yet — safe to ignore */ });
+    }catch(e){ /* permission denied, unsupported, or no backend — safe to ignore */ }
+  }
+  if('serviceWorker' in navigator && 'PushManager' in window && Notification.permission === 'granted'){
+    navigator.serviceWorker.ready.then(subscribeToPush);
+  }
+
+  // ---------- Background sync ----------
+  // If the device goes offline while an assignment is actively being tracked,
+  // ask the service worker to notify us once connectivity comes back.
+  async function registerBackgroundSync(){
+    if(!('serviceWorker' in navigator) || !('SyncManager' in window)) return;
+    try{
+      const registration = await navigator.serviceWorker.ready;
+      await registration.sync.register('sync-reminders');
+    }catch(e){ /* background sync unsupported or blocked — safe to ignore */ }
+  }
+  window.addEventListener('offline', () => {
+    if(assignments.some(a => a.status === 'in-progress')) registerBackgroundSync();
+  });
+
+  // ---------- Periodic background sync ----------
+  // Chromium-based browsers only, and only once the app is installed. The
+  // browser controls the real interval (often several hours minimum), so
+  // this supplements — it doesn't replace — the in-page reminder timers.
+  async function registerPeriodicSync(){
+    if(!('serviceWorker' in navigator)) return;
+    try{
+      const registration = await navigator.serviceWorker.ready;
+      if(!('periodicSync' in registration)) return;
+      const status = await navigator.permissions.query({ name: 'periodic-background-sync' });
+      if(status.state === 'granted'){
+        await registration.periodicSync.register('reminder-check', {
+          minInterval: 12 * 60 * 60 * 1000 // 12 hours — the browser may enforce a longer floor
+        });
+      }
+    }catch(e){ /* periodic sync unsupported or blocked — safe to ignore */ }
+  }
+
+  function escapeHtml(str){
+    const div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  // Turns "2026-07-27" into "Monday, July 27, 2026" and works out how urgent it is
+  function formatDueDate(isoDate){
+    if(!isoDate) return null;
+    const due = new Date(isoDate + 'T00:00:00');
+    const today = new Date();
+    today.setHours(0,0,0,0);
+    const label = due.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    const diffDays = Math.round((due - today) / 86400000);
+    let urgency = 'normal';
+    let relative;
+    if(diffDays < 0){ urgency = 'overdue'; relative = `Overdue by ${Math.abs(diffDays)} day${Math.abs(diffDays) === 1 ? '' : 's'}`; }
+    else if(diffDays === 0){ urgency = 'today'; relative = 'Due today'; }
+    else if(diffDays === 1){ relative = 'Due tomorrow'; }
+    else { relative = `Due in ${diffDays} days`; }
+    return { label, relative, urgency };
+  }
+
+  // Real reminder cadence: nothing fires until the student's chosen interval has
+  // actually elapsed, then it keeps firing at exactly that interval (no compression).
+  // The alarm now activates the instant each interval hits — no extra escalation delay.
+  function realTimingFor(minutes){
+    const periodMs = minutes * 60 * 1000;
+    return { periodMs };
+  }
+
+  // True once today's date is past the assignment's due date — reminders stop
+  // recurring past the deadline instead of nagging forever.
+  function isPastDeadline(task){
+    if(!task.dueDate) return false;
+    const due = new Date(task.dueDate + 'T23:59:59');
+    return new Date() > due;
+  }
+
+  // ---------- Role select (Teacher / Student) ----------
+  const roleModal = document.getElementById('roleModal');
+  const closeRoleBtn = document.getElementById('closeRoleBtn');
+  const chooseTeacherBtn = document.getElementById('chooseTeacherBtn');
+  const chooseStudentBtn = document.getElementById('chooseStudentBtn');
+  const switchRoleBtn = document.getElementById('switchRoleBtn');
+  const teacherView = document.getElementById('teacherView');
+  const studentView = document.getElementById('studentView');
+  const appGreetingTitle = document.getElementById('appGreetingTitle');
+  const addTeacherTaskForm = document.getElementById('addTeacherTaskForm');
+  const teacherTaskInput = document.getElementById('teacherTaskInput');
+  const teacherDueDateInput = document.getElementById('teacherDueDateInput');
+  const teacherTaskCounter = document.getElementById('teacherTaskCounter');
+  const teacherTaskList = document.getElementById('teacherTaskList');
+  const classCodeBanner = document.getElementById('classCodeBanner');
+  const classCodeText = document.getElementById('classCodeText');
+  const copyClassCodeBtn = document.getElementById('copyClassCodeBtn');
+  const serverStatusNote = document.getElementById('serverStatusNote');
+  const joinClassRow = document.getElementById('joinClassRow');
+  const joinClassCodeInput = document.getElementById('joinClassCodeInput');
+  const joinClassBtn = document.getElementById('joinClassBtn');
+  const joinClassStatus = document.getElementById('joinClassStatus');
+
+  function showServerNote(el, msg, isError){
+    el.textContent = msg;
+    el.style.display = msg ? '' : 'none';
+    el.style.color = isError ? '#fb4570' : '';
+  }
+
+  copyClassCodeBtn && copyClassCodeBtn.addEventListener('click', () => {
+    const info = loadClassInfo();
+    if(!info) return;
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(info.joinCode);
+    copyClassCodeBtn.textContent = 'Copied!';
+    setTimeout(() => { copyClassCodeBtn.textContent = 'Copy'; }, 1500);
+  });
+
+  const todayStr = new Date().toISOString().slice(0, 10);
+  teacherDueDateInput.min = todayStr;
+  dueDateInput.min = todayStr;
+
+  let currentRole = localStorage.getItem(ROLE_KEY); // 'teacher' | 'student' | null
+  let studentReadyOnce = false;
+
+  function openRoleModal(){
+    roleModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeRoleModal(){
+    roleModal.classList.remove('open');
+    if(!appModal.classList.contains('open')) document.body.style.overflow = '';
+  }
+
+  let pollTimer = null;
+
+  async function ensureTeacherClass(){
+    if(!API_BASE_URL){ classCodeBanner.style.display = 'none'; return; }
+    let info = loadClassInfo();
+    if(info){
+      classCodeText.textContent = info.joinCode;
+      classCodeBanner.style.display = 'flex';
+      return;
+    }
+    try{
+      const res = await fetch(`${API_BASE_URL}/api/classes`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+      });
+      if(!res.ok) throw new Error('bad response');
+      info = await res.json();
+      saveClassInfo(info);
+      classCodeText.textContent = info.joinCode;
+      classCodeBanner.style.display = 'flex';
+      showServerNote(serverStatusNote, '');
+    }catch(e){
+      showServerNote(serverStatusNote, 'Could not reach the server — posted assignments will only save on this device until it reconnects.', true);
+    }
+  }
+
+  function applyRoleView(){
+    if(currentRole === 'teacher'){
+      teacherView.style.display = '';
+      studentView.style.display = 'none';
+      appGreetingTitle.textContent = 'Welcome back, Teacher 👋';
+      appGreetingSub.textContent = 'Post an assignment with its exact deadline — students will see it and can\'t change it.';
+      ensureTeacherClass().then(renderTeacherTasks);
+    } else if(currentRole === 'student'){
+      teacherView.style.display = 'none';
+      studentView.style.display = '';
+      appGreetingTitle.textContent = 'Welcome in 👋';
+      const joined = loadJoinInfo();
+      if(API_BASE_URL && !joined){
+        joinClassRow.style.display = 'flex';
+      } else {
+        joinClassRow.style.display = 'none';
+        syncTeacherAssignments();
+      }
+      if(!studentReadyOnce){
+        studentReadyOnce = true;
+        resumeInProgressReminders();
+      }
+      renderTasks();
+      if(API_BASE_URL && joined && !pollTimer){
+        pollTimer = setInterval(() => { syncTeacherAssignments().then(renderTasks); }, 20000);
+      }
+    }
+  }
+
+  joinClassBtn && joinClassBtn.addEventListener('click', async () => {
+    const code = joinClassCodeInput.value.trim().toUpperCase();
+    if(!code){ showServerNote(joinClassStatus, 'Enter the code your teacher gave you.', true); return; }
+    joinClassBtn.disabled = true;
+    try{
+      const res = await fetch(`${API_BASE_URL}/api/classes/${code}/join`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+      });
+      if(!res.ok) throw new Error('no such class');
+      const data = await res.json();
+      saveJoinInfo({ studentId: data.studentId, classId: data.classId, joinCode: code });
+      joinClassRow.style.display = 'none';
+      showServerNote(joinClassStatus, '');
+      await syncTeacherAssignments();
+      renderTasks();
+      if(!pollTimer) pollTimer = setInterval(() => { syncTeacherAssignments().then(renderTasks); }, 20000);
+    }catch(e){
+      showServerNote(joinClassStatus, "Couldn't find a class with that code — double check it with your teacher.", true);
+    }finally{
+      joinClassBtn.disabled = false;
+    }
+  });
+
+  function openAppForRole(){
+    applyRoleView();
+    appModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  enterAppBtn.addEventListener('click', () => {
+    primeAudio();
+    if(currentRole === 'teacher' || currentRole === 'student'){
+      openAppForRole();
+    } else {
+      openRoleModal();
+    }
+  });
+
+  chooseTeacherBtn.addEventListener('click', () => {
+    currentRole = 'teacher';
+    localStorage.setItem(ROLE_KEY, currentRole);
+    closeRoleModal();
+    openAppForRole();
+  });
+  chooseStudentBtn.addEventListener('click', () => {
+    currentRole = 'student';
+    localStorage.setItem(ROLE_KEY, currentRole);
+    closeRoleModal();
+    openAppForRole();
+    primeAudio();
+    taskInput.focus();
+  });
+  closeRoleBtn.addEventListener('click', closeRoleModal);
+  roleModal.addEventListener('click', (e) => { if(e.target === roleModal) closeRoleModal(); });
+
+  switchRoleBtn.addEventListener('click', () => {
+    closeAppModal();
+    currentRole = null;
+    localStorage.removeItem(ROLE_KEY);
+    openRoleModal();
+  });
+
+  // ---------- Teacher: post an assignment with its exact deadline ----------
+  // Renders from whatever's in the local cache (TEACHER_KEY) — refreshFromServer()
+  // below is what keeps that cache current when a server is configured.
+  function renderTeacherTasks(){
+    const list = loadTeacherAssignments();
+    if(list.length === 0){
+      teacherTaskCounter.textContent = 'No assignments posted yet — add one above.';
+      teacherTaskList.innerHTML = `<p class="task-empty">Post an assignment above with its deadline — students using AUTOMATED will see it and get reminders about it.</p>`;
+      return;
+    }
+    teacherTaskCounter.textContent = `${list.length} assignment${list.length === 1 ? '' : 's'} posted`;
+    teacherTaskList.innerHTML = list.slice().reverse().map(p => {
+      const due = formatDueDate(p.dueDate);
+      return `
+        <div class="teacher-task-row">
+          <div>
+            <div class="t-name">${escapeHtml(p.name)}</div>
+            <div class="t-due">📅 ${due ? due.label : 'No date set'}${due ? ' · ' + due.relative : ''}</div>
+          </div>
+          <button type="button" data-delete-teacher="${p.id}" aria-label="Remove assignment" title="Remove">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>`;
+    }).join('');
+  }
+
+  async function refreshTeacherFromServer(){
+    const info = loadClassInfo();
+    if(!API_BASE_URL || !info) return;
+    try{
+      const res = await fetch(`${API_BASE_URL}/api/classes/${info.joinCode}/assignments`);
+      if(!res.ok) throw new Error('bad response');
+      const rows = await res.json();
+      saveTeacherAssignments(rows);
+      showServerNote(serverStatusNote, '');
+    }catch(e){
+      showServerNote(serverStatusNote, 'Could not reach the server — showing the last synced list.', true);
+    }
+  }
+
+  addTeacherTaskForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = teacherTaskInput.value.trim();
+    const dueDate = teacherDueDateInput.value;
+    if(!name || !dueDate) return;
+    const info = loadClassInfo();
+    if(API_BASE_URL && info){
+      try{
+        const res = await fetch(`${API_BASE_URL}/api/classes/${info.joinCode}/assignments`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${info.teacherToken}` },
+          body: JSON.stringify({ name, dueDate })
+        });
+        if(!res.ok) throw new Error('bad response');
+        showServerNote(serverStatusNote, '');
+      }catch(e){
+        showServerNote(serverStatusNote, 'Could not reach the server — this assignment only saved on this device.', true);
+      }
+      await refreshTeacherFromServer();
+    } else {
+      const list = loadTeacherAssignments();
+      list.push({ id: 't' + Date.now() + Math.floor(Math.random() * 1000), name, dueDate, postedAt: Date.now() });
+      saveTeacherAssignments(list);
+    }
+    teacherTaskInput.value = '';
+    teacherDueDateInput.value = '';
+    renderTeacherTasks();
+  });
+
+  teacherTaskList.addEventListener('click', async (e) => {
+    const delBtn = e.target.closest('[data-delete-teacher]');
+    if(!delBtn) return;
+    const id = delBtn.dataset.deleteTeacher;
+    const info = loadClassInfo();
+    if(API_BASE_URL && info){
+      try{
+        await fetch(`${API_BASE_URL}/api/classes/${info.joinCode}/assignments/${id}`, {
+          method: 'DELETE',
+          headers: { 'Authorization': `Bearer ${info.teacherToken}` }
+        });
+      }catch(e){ /* offline — local list still updates below */ }
+      await refreshTeacherFromServer();
+    } else {
+      const list = loadTeacherAssignments().filter(p => p.id !== id);
+      saveTeacherAssignments(list);
+    }
+    renderTeacherTasks();
+  });
+
+  // ---------- Student: pull in whatever the teacher has posted ----------
+  // Teacher-posted assignments are added once, with their deadline locked;
+  // the student only ever chooses how often they get reminded about it.
+  async function syncTeacherAssignments(){
+    const joined = loadJoinInfo();
+    if(API_BASE_URL && joined){
+      try{
+        const res = await fetch(`${API_BASE_URL}/api/classes/${joined.joinCode}/assignments`);
+        if(!res.ok) throw new Error('bad response');
+        const rows = await res.json();
+        saveTeacherAssignments(rows); // keep an offline cache too
+        showServerNote(joinClassStatus, '');
+      }catch(e){
+        showServerNote(joinClassStatus, 'Offline — showing the last synced assignments.', true);
+      }
+    }
+    const posted = loadTeacherAssignments();
+    const known = new Set(assignments.filter(a => a.source === 'teacher').map(a => a.teacherId));
+    let changed = false;
+    posted.forEach(p => {
+      if(!known.has(p.id)){
+        assignments.push({
+          id: nextId++,
+          name: p.name,
+          status: 'pending',
+          intervalMinutes: 60,
+          intervalLabel: '1 hour',
+          dueDate: p.dueDate,
+          source: 'teacher',
+          teacherId: p.id
+        });
+        changed = true;
+      }
+    });
+    if(changed){ saveStudentAssignments(); }
+  }
+  // Same-device, different-tab teacher posts sync in automatically (no-server mode).
+  window.addEventListener('storage', (e) => {
+    if(e.key === TEACHER_KEY && currentRole === 'student'){
+      syncTeacherAssignments().then(renderTasks);
+    }
+  });
+
+  // Reminders don't survive a page reload as running timers, so restart
+  // them for anything that was already "in progress" when we left off.
+  function resumeInProgressReminders(){
+    assignments.forEach(t => {
+      if(t.status === 'in-progress') scheduleReminders(t.id);
+    });
+  }
+
+  addTaskForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    primeAudio();
+    const name = taskInput.value.trim();
+    if(!name) return;
+    const minutes = Number(intervalSelect.value);
+    const label = intervalSelect.options[intervalSelect.selectedIndex].text;
+    const dueDate = dueDateInput.value || null;
+    addAssignment(name, minutes, label, dueDate, 'own', null);
+    taskInput.value = '';
+    dueDateInput.value = '';
+    taskInput.focus();
+  });
+
+  // Turns milliseconds remaining into a compact H:MM:SS or M:SS countdown label
+  function formatCountdown(ms){
+    let totalSec = Math.max(Math.ceil(ms / 1000), 0);
+    const h = Math.floor(totalSec / 3600);
+    totalSec %= 3600;
+    const m = Math.floor(totalSec / 60);
+    const s = totalSec % 60;
+    const time = h > 0
+      ? `${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`
+      : `${m}:${String(s).padStart(2,'0')}`;
+    return `Next reminder in ${time}`;
+  }
+
+  // Ticks the countdown badges every second without a full re-render, so
+  // buttons/inputs elsewhere in the list don't get rebuilt every tick.
+  setInterval(() => {
+    document.querySelectorAll('[data-timer-for]').forEach(el => {
+      const id = Number(el.dataset.timerFor);
+      const t = assignments.find(a => a.id === id);
+      if(!t || t.status !== 'in-progress' || !t.nextReminderAt) return;
+      el.textContent = formatCountdown(t.nextReminderAt - Date.now());
+    });
+  }, 1000);
+
+  function addAssignment(name, intervalMinutes, intervalLabel, dueDate, source, teacherId){
+    const task = { id: nextId++, name, status: 'pending', intervalMinutes, intervalLabel, dueDate, source: source || 'own', teacherId: teacherId || null };
+    assignments.push(task);
+    saveStudentAssignments();
+    renderTasks();
+    // No reminders yet — they only begin once the student clicks "Start Working"
+  }
+
+  function scheduleReminders(id){
+    clearTaskTimers(id);
+    const task = assignments.find(a => a.id === id);
+    if(!task || task.status !== 'in-progress' || isPastDeadline(task)) return;
+    const { periodMs } = realTimingFor(task.intervalMinutes);
+    task.nextReminderAt = Date.now() + periodMs;
+
+    // Fires once per real interval — nothing shows before the first interval
+    // has actually elapsed, and it keeps firing at that same interval until
+    // the assignment is marked complete or its due date passes.
+    function triggerOccurrence(){
+      const t = assignments.find(a => a.id === id);
+      if(!t || t.status !== 'in-progress'){
+        clearTaskTimers(id);
+        return;
+      }
+      if(isPastDeadline(t)){
+        failAssignment(id);
+        return;
+      }
+      t.nextReminderAt = Date.now() + periodMs;
+
+      // Step 1: a reminder notification appears
+      appNotificationSlot.innerHTML = `
+        <div class="app-notification">
+          <span class="dot">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M18 8a6 6 0 0 0-12 0c0 4-2 5-2 5h16s-2-1-2-5" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <div>
+            <strong>Unfinished Assignment Detected</strong>
+            <span>${escapeHtml(t.name)} — still not marked complete. Reminders every ${t.intervalLabel}.</span>
+          </div>
+        </div>`;
+      clearTimeout(notificationHideTimer);
+      notificationHideTimer = setTimeout(() => {
+        const el = appNotificationSlot.querySelector('.app-notification');
+        if(el){
+          el.classList.add('app-notification-out');
+          setTimeout(() => { appNotificationSlot.innerHTML = ''; }, 300);
+        } else {
+          appNotificationSlot.innerHTML = '';
+        }
+      }, 5000);
+      playNotificationSound();
+      showBrowserNotification('Unfinished Assignment Detected', `${t.name} — still not marked complete. Reminders every ${t.intervalLabel}.`);
+
+      // The alarm activates immediately too, right when the interval hits —
+      // no separate delay after the notification anymore.
+      alarmingId = id;
+      appAlarmText.innerHTML = `<strong>Alarm Activated</strong><span>${escapeHtml(t.name)} — time to finish it!</span>`;
+      appAlarmBanner.classList.add('show');
+      startRadarAlarm();
+      showBrowserNotification('Alarm Activated', `${t.name} — time to finish it!`);
+    }
+
+    // Step 3: repeat exactly every real interval — no compression, no drift
+    const notify = setInterval(triggerOccurrence, periodMs);
+    timers[id] = { notify, alarm: null };
+  }
+
+  function clearTaskTimers(id){
+    if(timers[id]){
+      clearInterval(timers[id].notify);
+      clearTimeout(timers[id].alarm);
+      delete timers[id];
+    }
+    const t = assignments.find(a => a.id === id);
+    if(t) t.nextReminderAt = null;
+  }
+
+  // Best-effort — lets the teacher's status dashboard reflect this student's
+  // progress on a teacher-posted assignment. Silently does nothing if there's
+  // no server configured or this task isn't a teacher-posted one.
+  function reportStatusToServer(t){
+    if(!API_BASE_URL || t.source !== 'teacher') return;
+    const joined = loadJoinInfo();
+    if(!joined) return;
+    fetch(`${API_BASE_URL}/api/assignments/${t.teacherId}/status`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        studentId: joined.studentId,
+        status: t.status,
+        intervalMinutes: t.intervalMinutes,
+        intervalLabel: t.intervalLabel
+      })
+    }).catch(() => { /* offline — will just be out of date on the teacher's dashboard */ });
+  }
+
+  function startWorking(id){
+    const t = assignments.find(a => a.id === id);
+    if(!t || t.status !== 'pending') return;
+    primeAudio();
+    // Teacher-assigned tasks show their own interval picker (the due date
+    // stays locked either way) — lock in whatever the student chose there.
+    if(t.source === 'teacher'){
+      const sel = document.querySelector(`[data-teacher-interval="${id}"]`);
+      if(sel){
+        t.intervalMinutes = Number(sel.value);
+        t.intervalLabel = sel.options[sel.selectedIndex].text;
+      }
+    }
+    t.status = 'in-progress';
+    scheduleReminders(id); // reminders begin now that work has officially started
+    saveStudentAssignments();
+    renderTasks();
+    reportStatusToServer(t);
+  }
+
+  function completeAssignment(id){
+    const t = assignments.find(a => a.id === id);
+    if(!t || t.status === 'complete' || t.status === 'failed') return;
+    t.status = 'complete';
+    clearTaskTimers(id);
+    if(alarmingId === id){
+      dismissAlarm();
+    }
+    saveStudentAssignments();
+    renderTasks();
+    reportStatusToServer(t);
+  }
+
+  // Called the moment a task's deadline passes without it being marked complete
+  // — whether it was still being worked on or never started at all.
+  function failAssignment(id){
+    const t = assignments.find(a => a.id === id);
+    if(!t || t.status === 'complete' || t.status === 'failed') return;
+    t.status = 'failed';
+    clearTaskTimers(id);
+    if(alarmingId === id){
+      dismissAlarm();
+    }
+    saveStudentAssignments();
+    renderTasks();
+    playFailSound();
+    showBrowserNotification('Deadline Missed', `${t.name} wasn't marked complete in time.`);
+    showFailedPopup(t);
+    reportStatusToServer(t);
+  }
+
+  function showFailedPopup(task){
+    const due = formatDueDate(task.dueDate);
+    failModalText.textContent = `"${task.name}" wasn't marked complete before its deadline${due ? ` (${due.label})` : ''}. It's now marked as failed.`;
+    failModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeFailModal(){
+    failModal.classList.remove('open');
+    if(!appModal.classList.contains('open')) document.body.style.overflow = '';
+  }
+  failModal.addEventListener('click', (e) => { if(e.target === failModal) closeFailModal(); });
+  document.querySelectorAll('[data-close-fail]').forEach(btn => btn.addEventListener('click', closeFailModal));
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && failModal.classList.contains('open')) closeFailModal();
+  });
+
+  // Safety net: catches deadlines passing on tasks that were never started
+  // (reminders only run once work begins, so those need their own check).
+  setInterval(() => {
+    assignments.forEach(t => {
+      if((t.status === 'pending' || t.status === 'in-progress') && isPastDeadline(t)){
+        failAssignment(t.id);
+      }
+    });
+  }, 15000);
+
+  // Removes a finished (complete/failed) assignment from this device's list.
+  // Only allowed once it's done — active/pending ones can't be removed, since
+  // that's what the deadline tracking depends on. Doesn't touch the teacher's
+  // records on the server; the student's own completion status they already
+  // reported stays there.
+  function removeTask(id){
+    const t = assignments.find(a => a.id === id);
+    if(!t || (t.status !== 'complete' && t.status !== 'failed')) return;
+    clearTaskTimers(id);
+    assignments = assignments.filter(a => a.id !== id);
+    saveStudentAssignments();
+    renderTasks();
+  }
+
+  function renderTasks(){
+    const pending = assignments.filter(a => a.status === 'pending' || a.status === 'in-progress').length;
+    if(assignments.length === 0){
+      taskCounter.textContent = 'No assignments yet — add one above.';
+      taskList.innerHTML = `<p class="task-empty">Type an assignment name above and hit "Add" to see it tracked here.</p>`;
+      appGreetingSub.textContent = 'Add your real assignments below and AUTOMATED will start tracking them.';
+      return;
+    }
+    taskCounter.textContent = `${assignments.length} assignment${assignments.length === 1 ? '' : 's'} · ${pending} pending`;
+    appGreetingSub.textContent = pending === 0
+      ? 'Nice work — nothing left overdue.'
+      : `You have ${pending} unfinished assignment${pending === 1 ? '' : 's'}.`;
+
+    taskList.innerHTML = assignments.map(t => {
+      const isDone = t.status === 'complete';
+      const isFailed = t.status === 'failed';
+      const isActive = t.status === 'in-progress';
+      const stateClass = isDone ? 'complete' : (isFailed ? 'failed' : (isActive ? 'active' : 'danger'));
+      const percent = isDone ? '100%' : (isFailed ? 'Missed' : (isActive ? '50%' : '0%'));
+      const barClass = isDone ? '' : (isFailed ? 'red' : (isActive ? 'blue' : 'red'));
+      const barFill = isDone
+        ? `<i style="width:100%; background:linear-gradient(90deg,#34d399,#10b981);"></i>`
+        : (isFailed ? `<i style="width:100%; background:linear-gradient(90deg,#fb4570,#ec4899);"></i>` : (isActive ? `<i style="width:50%;"></i>` : '<i></i>'));
+      const due = formatDueDate(t.dueDate);
+      const isTeacherTask = t.source === 'teacher';
+      const dueHtml = due
+        ? `<div class="task-due ${(isDone || isFailed) ? '' : due.urgency}">📅 ${due.label} · ${due.relative}</div>${isTeacherTask ? `<div class="locked-due">🔒 Set by your teacher — deadline can't be changed</div>` : ''}`
+        : '';
+      let actionHtml;
+      if(isDone){
+        actionHtml = `
+          <div class="complete-tag"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#10b981"/><path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Marked complete</div>
+          <button class="start-btn remove-btn" data-remove-task="${t.id}">Remove</button>`;
+      } else if(isFailed){
+        actionHtml = `
+          <div class="failed-tag"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#fb4570"/><path d="M9 9l6 6M15 9l-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Deadline passed — not completed</div>
+          <button class="start-btn remove-btn" data-remove-task="${t.id}">Remove</button>`;
+      } else if(isActive){
+        actionHtml = `
+          <div class="in-progress-tag">In progress — reminders active until marked complete</div>
+          <button class="start-btn" data-complete="${t.id}">Mark as Complete</button>`;
+      } else if(isTeacherTask){
+        actionHtml = `
+          <div class="interval-row" style="margin:2px 0 0;">
+            <label>Remind me every</label>
+            <select data-teacher-interval="${t.id}" aria-label="Reminder interval">
+              <option value="1">1 minute</option>
+              <option value="5">5 minutes</option>
+              <option value="15">15 minutes</option>
+              <option value="30">30 minutes</option>
+              <option value="60" selected>1 hour</option>
+              <option value="120">2 hours</option>
+              <option value="180">3 hours</option>
+              <option value="240">4 hours</option>
+              <option value="360">6 hours</option>
+              <option value="720">12 hours</option>
+              <option value="1440">24 hours</option>
+            </select>
+          </div>
+          <button class="start-btn" data-start="${t.id}">Start Working</button>`;
+      } else {
+        actionHtml = `<button class="start-btn" data-start="${t.id}">Start Working</button>`;
+      }
+      const timerHtml = isActive
+        ? `<div class="task-timer" data-timer-for="${t.id}">${formatCountdown(Math.max((t.nextReminderAt || Date.now()) - Date.now(), 0))}</div>`
+        : '';
+      return `
+        <div class="app-task ${stateClass}">
+          <div class="top"><span>${escapeHtml(t.name)}</span><span>${percent}</span></div>
+          ${dueHtml}
+          <div class="task-interval">Reminders every ${t.intervalLabel}</div>
+          ${timerHtml}
+          <div class="bar ${barClass}">${barFill}</div>
+          ${actionHtml}
+        </div>`;
+    }).join('');
+
+  }
+
+  taskList.addEventListener('click', (e) => {
+    const startBtn = e.target.closest('[data-start]');
+    if(startBtn){ startWorking(Number(startBtn.dataset.start)); return; }
+    const completeBtn = e.target.closest('[data-complete]');
+    if(completeBtn){ completeAssignment(Number(completeBtn.dataset.complete)); return; }
+    const removeBtn = e.target.closest('[data-remove-task]');
+    if(removeBtn){ removeTask(Number(removeBtn.dataset.removeTask)); return; }
+  });
+
+  renderTasks();
+
+  function closeAppModal(){
+    appModal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  appModal.addEventListener('click', (e) => {
+    if(e.target === appModal) closeAppModal();
+  });
+  document.querySelectorAll('[data-close-app]').forEach(btn => {
+    btn.addEventListener('click', closeAppModal);
+  });
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && appModal.classList.contains('open')) closeAppModal();
+  });
+
+  // PWA install support — makes the app installable to a home screen / app drawer
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(() => registerPeriodicSync())
+        .catch(() => { /* offline caching unavailable, app still works online */ });
+    });
+  }
+</script>
+
+</body>
+</html>
